@@ -1,0 +1,4803 @@
+This file is a merged representation of the entire codebase, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of the entire repository's contents.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+app/
+  globals.css
+  layout.tsx
+  page.tsx
+components/
+  chapters/
+    ChEconomics.tsx
+    ChEnding.tsx
+    ChFavourites.tsx
+    ChLetter.tsx
+    ChLittleThings.tsx
+    ChOpening.tsx
+    ChPhotos.tsx
+    ChStory.tsx
+    ChTrain.tsx
+  system/
+    ChapterNav.tsx
+    Gate.tsx
+    Lightbox.tsx
+    MusicToggle.tsx
+    SmoothScroll.tsx
+    SplitText.tsx
+    ThemeDirector.tsx
+    Toast.tsx
+  train/
+    MarqueeAlongSvgPath.tsx
+  Experience.tsx
+content/
+  kira.ts
+  photos.generated.json
+  train.generated.json
+lib/
+  gsap.ts
+  scroll.ts
+  utils.ts
+public/
+  audio/
+    README.txt
+  photos/
+    full/
+      01.webp
+      02.webp
+      03.webp
+      04.webp
+      05.webp
+      06.webp
+      07.webp
+      08.webp
+      09.webp
+      10.webp
+      11.webp
+      12.webp
+      13.webp
+      14.webp
+      15.webp
+      16.webp
+      17.webp
+      18.webp
+      19.webp
+      20.webp
+      21.webp
+      22.webp
+    md/
+      01.webp
+      02.webp
+      03.webp
+      04.webp
+      05.webp
+      06.webp
+      07.webp
+      08.webp
+      09.webp
+      10.webp
+      11.webp
+      12.webp
+      13.webp
+      14.webp
+      15.webp
+      16.webp
+      17.webp
+      18.webp
+      19.webp
+      20.webp
+      21.webp
+      22.webp
+    thumb/
+      01.webp
+      02.webp
+      03.webp
+      04.webp
+      05.webp
+      06.webp
+      07.webp
+      08.webp
+      09.webp
+      10.webp
+      11.webp
+      12.webp
+      13.webp
+      14.webp
+      15.webp
+      16.webp
+      17.webp
+      18.webp
+      19.webp
+      20.webp
+      21.webp
+      22.webp
+    train/
+      full/
+        001.webp
+        002.webp
+        003.webp
+        004.webp
+        005.webp
+        006.webp
+        007.webp
+        008.webp
+        009.webp
+        010.webp
+        011.webp
+        012.webp
+        013.webp
+        014.webp
+        015.webp
+        016.webp
+        017.webp
+        018.webp
+        019.webp
+        020.webp
+        021.webp
+        022.webp
+        023.webp
+        024.webp
+        025.webp
+        026.webp
+        027.webp
+        028.webp
+        029.webp
+        030.webp
+        031.webp
+        032.webp
+        033.webp
+        034.webp
+        035.webp
+        036.webp
+        037.webp
+        038.webp
+        039.webp
+        040.webp
+        041.webp
+        042.webp
+        043.webp
+        044.webp
+        045.webp
+        046.webp
+        047.webp
+        048.webp
+        049.webp
+        050.webp
+        051.webp
+        052.webp
+        053.webp
+        054.webp
+      thumb/
+        001.webp
+        002.webp
+        003.webp
+        004.webp
+        005.webp
+        006.webp
+        007.webp
+        008.webp
+        009.webp
+        010.webp
+        011.webp
+        012.webp
+        013.webp
+        014.webp
+        015.webp
+        016.webp
+        017.webp
+        018.webp
+        019.webp
+        020.webp
+        021.webp
+        022.webp
+        023.webp
+        024.webp
+        025.webp
+        026.webp
+        027.webp
+        028.webp
+        029.webp
+        030.webp
+        031.webp
+        032.webp
+        033.webp
+        034.webp
+        035.webp
+        036.webp
+        037.webp
+        038.webp
+        039.webp
+        040.webp
+        041.webp
+        042.webp
+        043.webp
+        044.webp
+        045.webp
+        046.webp
+        047.webp
+        048.webp
+        049.webp
+        050.webp
+        051.webp
+        052.webp
+        053.webp
+        054.webp
+scripts/
+  frames_photos.py
+  photos.mjs
+  rename_photos.py
+  train_caption_list.py
+  train_photos.py
+.gitignore
+eslint.config.mjs
+frames-preview.jpg
+next.config.ts
+package.json
+postcss.config.mjs
+README.md
+tsconfig.json
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path="app/globals.css">
+@import "tailwindcss";
+
+/* ═══════════════════════════════════════════════════════════════════════
+   Design system — quiet, warm, paper-like.
+   Ivory and pampas grounds, slate ink, one clay accent used sparingly.
+   Serif for headings and the letter, grotesk for everything else.
+   ═══════════════════════════════════════════════════════════════════════ */
+:root {
+  /* palette */
+  --ivory: #faf9f5;
+  --pampas: #f0eee6;
+  --cloud: #e8e6dc;
+  --oat: #e8e1d3;
+  --manilla: #ebdbbc;
+  --kraft: #d4a27f;
+  --clay: #d97757;
+  --clay-ink: #b85c3e;   /* clay dark enough for text on light grounds */
+  --slate: #141413;
+  --slate-2: #3d3d3a;
+  --slate-3: #73726c;
+  --night: #1f1e1d;
+
+  /* live theme (tweened by ThemeDirector) */
+  --bg: #faf9f5;
+  --fg: #141413;
+  --muted: #73726c;
+  --line: rgba(20, 20, 19, 0.12);
+
+  /* type */
+  --f-serif: "Source Serif 4 Variable", "Source Serif 4", "Iowan Old Style", Georgia, serif;
+  --f-sans: "Hanken Grotesk Variable", "Hanken Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-script: "Caveat", "Segoe Print", cursive;
+
+  /* scale (≈1.25) */
+  --t-xs: 0.8125rem;
+  --t-sm: 0.9375rem;
+  --t-md: 1.0625rem;
+  --t-lg: clamp(1.3rem, 1.1rem + 0.8vw, 1.6rem);
+  --t-xl: clamp(1.9rem, 1.4rem + 2vw, 3rem);
+  --t-2xl: clamp(2.6rem, 1.6rem + 4.4vw, 5.5rem);
+  --t-hero: clamp(4.5rem, 2rem + 13vw, 13rem);
+
+  --gutter: clamp(1.25rem, 5vw, 4rem);
+  --radius: 10px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --shadow: 0 1px 2px rgba(20, 20, 19, 0.06), 0 12px 32px -16px rgba(20, 20, 19, 0.22);
+
+  color-scheme: light;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: env(safe-area-inset-top, 0px); }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+body {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font-family: var(--f-sans); font-size: var(--t-md); line-height: 1.6;
+  overflow-x: clip; -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent;
+}
+img { max-width: 100%; display: block; }
+button { font: inherit; color: inherit; }
+::selection { background: var(--manilla); color: var(--slate); }
+:focus-visible { outline: 2px solid var(--clay); outline-offset: 3px; border-radius: 4px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+.split-word { display: inline-block; white-space: nowrap; }
+.split-char { display: inline-block; }
+
+main.story { position: relative; z-index: 1; }
+.chapter { position: relative; }
+.display { font-family: var(--f-serif); }
+/* quiet handwriting-free notes; the script face is kept for the letter signature only */
+.hand { font-family: var(--f-serif); font-style: italic; }
+.kicker { font-size: var(--t-sm); color: var(--muted); }
+
+/* buttons */
+.btn-solid {
+  appearance: none; cursor: pointer; min-height: 44px; padding: 0.75rem 1.4rem;
+  border-radius: var(--radius); border: 0; background: var(--fg); color: var(--bg);
+  font-size: var(--t-sm); font-weight: 500; transition: opacity 0.25s;
+}
+.btn-solid:hover { opacity: 0.86; }
+.btn-solid:disabled { opacity: 0.35; cursor: default; }
+.btn-quiet {
+  appearance: none; cursor: pointer; min-height: 44px; padding: 0.7rem 1.2rem;
+  border-radius: var(--radius); background: transparent; color: var(--fg);
+  border: 1px solid var(--line); font-size: var(--t-sm); font-weight: 500;
+  transition: background 0.25s, border-color 0.25s;
+}
+.btn-quiet:hover { border-color: var(--muted); }
+
+html.is-gated main.story, html.is-gated .chapnav, html.is-gated .progress-mobile, html.is-gated .music { visibility: hidden; }
+
+/* ───────── Chrome: chapter rail, progress, music, notes ───────── */
+.chapnav {
+  position: fixed; z-index: 50; right: clamp(0.75rem, 2vw, 1.75rem); top: 50%; transform: translateY(-50%);
+  display: none; flex-direction: column; gap: 0.85rem; list-style: none; margin: 0; padding: 0; color: var(--fg);
+}
+@media (min-width: 900px) { .chapnav { display: flex; } }
+.chapnav button { display: flex; align-items: center; gap: 0.7rem; flex-direction: row-reverse; background: none; border: 0; padding: 0.15rem; cursor: pointer; color: inherit; }
+.chapnav .tick { width: 12px; height: 1px; background: currentColor; opacity: 0.3; transition: width 0.5s var(--ease), opacity 0.3s, background 0.3s; }
+.chapnav .label { font-size: var(--t-xs); color: var(--muted); opacity: 0; transform: translateX(6px); transition: opacity 0.3s, transform 0.4s var(--ease); white-space: nowrap; }
+.chapnav button:hover .label, .chapnav button:focus-visible .label, .chapnav li.active .label { opacity: 1; transform: none; }
+.chapnav li.active .tick { width: 28px; opacity: 1; background: var(--clay); }
+
+.progress-mobile { position: fixed; z-index: 50; left: 0; right: 0; top: 0; padding-top: env(safe-area-inset-top, 0px); pointer-events: none; }
+.progress-mobile .bar { height: 2px; background: var(--clay); transform-origin: left; transform: scaleX(0); }
+.progress-mobile .name { font-size: 0.75rem; padding: 0.55rem var(--gutter); color: var(--muted); }
+@media (min-width: 900px) { .progress-mobile .name { display: none; } }
+
+.music {
+  position: fixed; z-index: 55; left: var(--gutter); bottom: calc(env(safe-area-inset-bottom, 0px) + 1rem);
+  display: flex; align-items: center; gap: 0.6rem; min-height: 40px;
+  background: rgba(250, 249, 245, 0.85); color: var(--slate);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  border: 1px solid rgba(20, 20, 19, 0.12); border-radius: 999px;
+  padding: 0.45rem 0.95rem 0.45rem 0.75rem; cursor: pointer; font-size: var(--t-xs); box-shadow: var(--shadow);
+}
+.music .bars { display: flex; align-items: flex-end; gap: 2px; height: 12px; width: 14px; }
+.music .bars i { flex: 1; background: var(--clay); height: 30%; border-radius: 1px; }
+.music.playing .bars i { animation: eq 1s ease-in-out infinite; }
+.music.playing .bars i:nth-child(2) { animation-delay: -0.33s; }
+.music.playing .bars i:nth-child(3) { animation-delay: -0.66s; }
+@keyframes eq { 0%, 100% { height: 25%; } 50% { height: 100%; } }
+
+.secret {
+  position: absolute; z-index: 5; width: 44px; height: 44px; display: grid; place-items: center;
+  background: none; border: 0; cursor: pointer; color: var(--clay); opacity: 0.45; font-size: 0.8rem;
+  transition: opacity 0.3s, transform 0.4s var(--ease);
+}
+.secret:hover { opacity: 1; transform: rotate(45deg); }
+.toast {
+  position: fixed; z-index: 85; left: 50%; bottom: calc(env(safe-area-inset-bottom, 0px) + 4.5rem);
+  max-width: min(26rem, calc(100vw - 2rem)); padding: 0.85rem 1.1rem;
+  background: var(--slate); color: var(--ivory); border-radius: var(--radius);
+  font-family: var(--f-serif); font-style: italic; font-size: 1.05rem; line-height: 1.35; text-align: center;
+  box-shadow: 0 16px 40px -16px rgba(20, 20, 19, 0.5);
+}
+
+.scroll-hint { position: absolute; left: 50%; bottom: calc(env(safe-area-inset-bottom, 0px) + 2.25rem); transform: translateX(-50%); display: grid; justify-items: center; gap: 0.6rem; font-size: var(--t-xs); color: var(--muted); }
+.scroll-hint i { width: 1px; height: 36px; background: linear-gradient(var(--muted), transparent); animation: hint 2.4s var(--ease) infinite; transform-origin: top; }
+@keyframes hint { 0% { transform: scaleY(0); } 60% { transform: scaleY(1); opacity: 1; } 100% { transform: scaleY(1); opacity: 0; } }
+
+/* ───────── Lightbox + all-photos grid ───────── */
+.lightbox {
+  position: fixed; inset: 0; z-index: 70; display: grid; place-items: center; align-content: center; gap: 1rem;
+  background: rgba(20, 20, 19, 0.9);
+  padding: calc(env(safe-area-inset-top, 0px) + 1rem) 1rem calc(env(safe-area-inset-bottom, 0px) + 1rem);
+}
+.lightbox__card { margin: 0; display: grid; gap: 0.6rem; justify-items: center; max-width: min(92vw, 60rem); }
+.lightbox__img { position: relative; overflow: hidden; border-radius: 6px; background-size: cover; background-position: center; background-repeat: no-repeat; }
+.lightbox__img img { width: 100%; height: 100%; object-fit: cover; }
+.lightbox__card figcaption .hand { color: var(--pampas); font-size: 1.05rem; }
+.lightbox__bar { display: flex; align-items: center; gap: 0.5rem; color: var(--pampas); font-size: var(--t-sm); font-variant-numeric: tabular-nums; }
+.lightbox__bar button {
+  min-width: 44px; height: 44px; padding: 0 0.9rem; border-radius: var(--radius); cursor: pointer;
+  background: rgba(240, 238, 230, 0.08); border: 1px solid rgba(240, 238, 230, 0.18); color: var(--pampas); font-size: 1.1rem;
+}
+.lightbox__close { font-size: var(--t-sm) !important; margin-left: 0.5rem; }
+
+.pindex {
+  position: fixed; inset: 0; z-index: 65; overflow-y: auto; overscroll-behavior: contain;
+  background: var(--ivory); color: var(--slate);
+  padding: calc(env(safe-area-inset-top, 0px) + 1rem) var(--gutter) calc(env(safe-area-inset-bottom, 0px) + 2rem);
+}
+.pindex__head { position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; align-items: center; padding: 0.5rem 0 1rem; background: var(--ivory); }
+.pindex__head h3 { margin: 0; font-family: var(--f-serif); font-size: var(--t-xl); font-weight: 400; }
+.pindex__head button { min-height: 44px; padding: 0 1.1rem; border-radius: var(--radius); cursor: pointer; background: transparent; border: 1px solid rgba(20, 20, 19, 0.15); }
+.pindex__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(30vw, 7.5rem), 1fr)); gap: 6px; }
+.pindex__cell { position: relative; aspect-ratio: 1; padding: 0; border: 0; cursor: pointer; overflow: hidden; border-radius: 6px; }
+.pindex__cell img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s var(--ease); }
+.pindex__cell:hover img { transform: scale(1.04); }
+.pindex__cell span { position: absolute; left: 6px; bottom: 4px; font-size: 0.6875rem; color: #fff; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6); font-variant-numeric: tabular-nums; }
+
+/* ═══════════════════════════════════════════════════════════════════════
+   Gate
+   ═══════════════════════════════════════════════════════════════════════ */
+.gate {
+  position: fixed; inset: 0; z-index: 80; display: grid; place-items: center;
+  background: var(--ivory); color: var(--slate); text-align: center;
+  padding: calc(env(safe-area-inset-top, 0px) + 2rem) var(--gutter) calc(env(safe-area-inset-bottom, 0px) + 2rem);
+}
+.gate__inner { display: grid; justify-items: center; gap: 1.6rem; max-width: 34rem; }
+.gate__for { margin: 0; font-size: var(--t-sm); color: var(--slate-3); }
+.gate__title { margin: 0; font-family: var(--f-serif); font-weight: 350; font-size: var(--t-2xl); line-height: 1.05; letter-spacing: -0.02em; }
+.gate__bar { width: min(14rem, 60vw); height: 1px; background: var(--cloud); overflow: hidden; }
+.gate__bar i { display: block; height: 100%; background: var(--clay); transform-origin: left; }
+.gate__open { min-width: 8.5rem; }
+.gate__note { margin: 0; font-size: var(--t-xs); color: var(--slate-3); }
+.gate__timer { display: flex; gap: clamp(1rem, 5vw, 2.5rem); font-variant-numeric: lining-nums tabular-nums; }
+.gate__timer div { display: grid; gap: 0.4rem; }
+.gate__timer b { font-family: var(--f-serif); font-weight: 300; font-size: clamp(2.6rem, 10vw, 4.5rem); line-height: 1; }
+.gate__timer span { font-size: var(--t-xs); color: var(--slate-3); }
+.gate__preview { position: absolute; bottom: calc(env(safe-area-inset-bottom, 0px) + 1.5rem); right: 1.5rem; font-size: var(--t-xs); color: var(--slate-3); background: none; border: 0; cursor: pointer; text-decoration: underline; }
+
+/* ═══════════════════════════════════════════════════════════════════════
+   Shared section layout
+   ═══════════════════════════════════════════════════════════════════════ */
+.chapter:not(.op) { padding: clamp(6rem, 16vh, 11rem) var(--gutter); }
+.sec-head {
+  position: relative; max-width: 72rem; margin: 0 auto clamp(3rem, 8vh, 5.5rem);
+  display: grid; gap: 1rem;
+}
+@media (min-width: 900px) { .sec-head { grid-template-columns: 8rem minmax(0, 1fr); gap: 2rem; } }
+.sec-num { margin: 0.6rem 0 0; font-size: var(--t-sm); color: var(--clay-ink); font-variant-numeric: tabular-nums; }
+.chapter[data-theme="slate"] .sec-num { color: var(--kraft); }
+.sec-title { margin: 0; font-family: var(--f-serif); font-weight: 400; font-size: var(--t-2xl); line-height: 1.04; letter-spacing: -0.02em; max-width: 16ch; }
+.sec-lede { margin: 1.1rem 0 0; max-width: 46ch; font-size: var(--t-md); color: var(--muted); }
+.sec-head .btn-quiet { margin-top: 1.5rem; }
+
+/* ═════════ Opening ═════════ */
+.op__stage {
+  position: relative; height: 100svh; display: grid; place-items: center;
+  padding: 0 var(--gutter); overflow: hidden;
+}
+.op__quote {
+  grid-area: 1 / 1; margin: 0; max-width: 20ch; text-align: center;
+  font-family: var(--f-serif); font-weight: 350; font-size: clamp(2rem, 1.3rem + 3.2vw, 4rem); line-height: 1.15; letter-spacing: -0.02em;
+}
+.op__wish { grid-area: 1 / 1; display: grid; justify-items: center; text-align: center; gap: 1.2rem; max-width: 60rem; }
+.op__date { margin: 0; font-size: var(--t-sm); color: var(--clay-ink); }
+.op__title { margin: 0; font-family: var(--f-serif); font-weight: 350; font-size: clamp(2.8rem, 1.4rem + 7vw, 8rem); line-height: 1; letter-spacing: -0.035em; }
+.op__name { position: relative; display: inline-grid; background: none; border: 0; padding: 0; cursor: pointer; font: inherit; color: inherit; letter-spacing: inherit; }
+.op__name > * { grid-area: 1 / 1; }
+.op__nowrap { white-space: nowrap; }
+.op__name .is-hidden { visibility: hidden; }
+.op__nick { font-style: italic; color: var(--clay-ink); white-space: nowrap; justify-self: center; animation: fadeIn 0.4s var(--ease); }
+@keyframes fadeIn { from { opacity: 0; } }
+.op__sub { margin: 0.4rem 0 0; max-width: 34ch; color: var(--muted); }
+.op__hint { position: absolute; bottom: calc(env(safe-area-inset-bottom, 0px) + 2rem); left: 0; right: 0; margin: 0; text-align: center; font-size: var(--t-xs); color: var(--muted); }
+@media (prefers-reduced-motion: reduce) {
+  .op__stage { height: auto; min-height: 100svh; padding-block: 7rem; gap: 5rem; }
+  .op__quote, .op__wish { grid-area: auto; }
+}
+
+/* ═════════ Photo train ═════════ */
+.chapter.train { padding-bottom: clamp(3rem, 8vh, 6rem); overflow: clip; }
+.train__wrap {
+  --tw: max(100vw, 900px);
+  position: relative; width: var(--tw); margin-left: calc(50% - var(--tw) / 2);
+  aspect-ratio: 996 / 330;
+}
+@media (max-width: 599px) { .train__wrap { --tw: 200vw; --car-px: 64px; } }
+
+.train__track { stroke: var(--kraft); stroke-width: 1; stroke-linecap: round; opacity: 0.8; }
+.train__car {
+  margin: 0; padding: 4px; background: #fff; border-radius: 6px;
+  box-shadow: 0 1px 2px rgba(20, 20, 19, 0.08), 0 10px 22px -12px rgba(20, 20, 19, 0.35);
+  transition: scale 0.4s var(--ease);
+}
+.train__car:hover { scale: 1.12; }
+.train__car img {
+  width: calc(var(--car-px, 72px) * var(--car, 1)); height: calc(var(--car-px, 72px) * var(--car, 1));
+  object-fit: cover; border-radius: 3px; pointer-events: none; user-select: none;
+}
+
+/* ═════════ Photos ═════════ */
+.ph__wall {
+  max-width: 80rem; margin: 0 auto;
+  display: grid; grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr));
+  gap: clamp(0.6rem, 1.6vw, 1.25rem); align-items: start;
+}
+.ph__col { display: grid; gap: clamp(0.6rem, 1.6vw, 1.25rem); will-change: transform; }
+.ph__col:nth-child(even) { padding-top: clamp(2rem, 6vw, 5rem); }
+.ph__item { display: grid; gap: 0.4rem; padding: 0; border: 0; background: none; cursor: zoom-in; text-align: left; }
+.ph__frame { display: block; width: 100%; overflow: hidden; border-radius: 8px; }
+.ph__frame img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s var(--ease); }
+.ph__item:hover img { transform: scale(1.03); }
+.ph__cap { font-size: 0.6875rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* ═════════ Favourites ═════════ */
+.fav__list { max-width: 72rem; margin: 0 auto; display: grid; gap: clamp(5rem, 14vh, 9rem); }
+.fav__row { display: grid; gap: 1.75rem; align-items: center; }
+@media (min-width: 900px) {
+  .fav__row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(3rem, 7vw, 7rem); }
+  .fav__row:nth-child(even) .fav__img { order: 2; }
+}
+.fav__img { margin: 0; overflow: hidden; border-radius: 10px; width: 100%; max-width: 34rem; justify-self: center; }
+.fav__img img { width: 100%; height: 100%; object-fit: cover; }
+.fav__text { max-width: 28rem; }
+.fav__no { margin: 0 0 0.75rem; font-size: var(--t-sm); color: var(--clay-ink); }
+.fav__text h3 { margin: 0; font-family: var(--f-serif); font-weight: 400; font-size: var(--t-xl); line-height: 1.1; letter-spacing: -0.015em; }
+.fav__medium { margin: 0.75rem 0 0; font-size: var(--t-sm); color: var(--muted); }
+.fav__note { margin: 1.25rem 0 0; font-family: var(--f-serif); font-style: italic; font-size: var(--t-lg); line-height: 1.4; color: var(--slate-2); }
+
+/* ═════════ Our story ═════════ */
+.st__list { position: relative; max-width: 72rem; margin: 0 auto; }
+.st__list ol { list-style: none; margin: 0; padding: 0; display: grid; gap: clamp(3.5rem, 9vh, 6rem); }
+.st__rail { position: absolute; top: 0.6rem; bottom: 0; left: 5px; width: 1px; background: var(--line); }
+.st__fill { position: absolute; inset: 0; background: var(--clay); transform-origin: top; }
+.st__item { position: relative; padding-left: 2.25rem; }
+@media (min-width: 900px) { .st__list { padding-left: 8rem; } .st__rail { left: calc(8rem + 5px); } }
+.st__dot {
+  position: absolute; left: 0; top: 0.45rem; width: 11px; height: 11px; border-radius: 50%;
+  background: var(--bg); border: 1px solid rgba(20, 20, 19, 0.3); transition: background 0.4s, border-color 0.4s;
+}
+.st__item.is-on .st__dot { background: var(--clay); border-color: var(--clay); }
+.st__when { margin: 0; font-size: var(--t-sm); color: var(--clay-ink); }
+.st__body h3 { margin: 0.35rem 0 0.6rem; font-family: var(--f-serif); font-weight: 400; font-size: var(--t-xl); line-height: 1.1; }
+.st__text { margin: 0; max-width: 44ch; color: var(--slate-2); }
+.st__photo { margin-top: 1.2rem; width: min(70vw, 18rem); border-radius: 8px; }
+
+/* ═════════ Economics ═════════ */
+.ec__grid { max-width: 72rem; margin: 0 auto; display: grid; gap: clamp(0.9rem, 2vw, 1.5rem); }
+@media (min-width: 900px) { .ec__grid { grid-template-columns: 1fr 1fr; } .ec__wide { grid-column: 1 / -1; } }
+.ec__card {
+  background: var(--ivory); border: 1px solid var(--line); border-radius: 14px;
+  padding: clamp(1.25rem, 3.5vw, 2.25rem);
+}
+.ec__card h3 { margin: 0 0 1.25rem; font-family: var(--f-serif); font-weight: 400; font-size: var(--t-lg); }
+.ec__sub { margin: 1.2rem 0 0.2rem; font-size: var(--t-xs); font-weight: 600; color: var(--muted); }
+.ec__row { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 0.65rem 0; border-bottom: 1px solid var(--cloud); font-size: var(--t-sm); }
+.ec__row b { font-weight: 500; font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; }
+.ec__total { border-bottom: 0; border-top: 1px solid var(--slate); margin-top: 0.3rem; font-weight: 500; }
+.ec__total b { font-family: var(--f-serif); font-size: var(--t-lg); font-weight: 400; }
+.ec__num.neg { color: var(--clay-ink); }
+.ec__you { font-style: italic; color: var(--clay-ink); }
+.inf { font-family: Georgia, "Times New Roman", serif; font-weight: 400; color: var(--clay-ink); font-size: 1.15em; }
+.ec__fine { margin: 1rem 0 0; font-size: var(--t-sm); color: var(--muted); max-width: 48ch; }
+.ec__chartHead { display: grid; gap: 1.5rem; }
+@media (min-width: 900px) { .ec__chartHead { grid-template-columns: 1fr auto; align-items: start; } }
+.ec__chartHead h3 { margin-bottom: 0; }
+.ec__chartHead .ec__fine { margin-top: 0.5rem; }
+.ec__stats { display: flex; flex-wrap: wrap; gap: 1rem 2rem; margin: 0; }
+.ec__stats div { display: grid; gap: 0.2rem; }
+.ec__stats dt { font-size: var(--t-xs); color: var(--muted); }
+.ec__stats dd { margin: 0; font-family: var(--f-serif); font-size: var(--t-lg); font-variant-numeric: tabular-nums; }
+.ec__chart { width: 100%; height: auto; margin: 1.5rem 0 0.5rem; overflow: visible; }
+.ec__chart .grid { stroke: var(--cloud); }
+.ec__chart .book { fill: none; stroke: var(--slate-3); stroke-width: 1.2; stroke-dasharray: 4 5; }
+.ec__chart .ours { fill: none; stroke: var(--clay); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.ec__chart .dot { fill: var(--clay); stroke: var(--ivory); stroke-width: 2; }
+.ec__legend { display: flex; gap: 1.5rem; font-size: var(--t-xs); color: var(--muted); }
+.ec__legend span::before { content: ""; display: inline-block; width: 14px; height: 2px; margin-right: 0.45rem; vertical-align: middle; }
+.ec__legend .l-ours::before { background: var(--clay); }
+.ec__legend .l-book::before { background: repeating-linear-gradient(90deg, var(--slate-3) 0 4px, transparent 4px 7px); }
+.ec__range { width: 100%; height: 44px; accent-color: var(--clay); margin-top: 0.5rem; }
+.ec__audit { display: grid; justify-items: start; }
+.ec__report { display: grid; gap: 0.9rem; max-width: 56ch; animation: fadeIn 0.6s var(--ease); }
+.ec__report p { margin: 0; }
+.ec__stamp {
+  justify-self: start; padding: 0.35rem 0.75rem; border-radius: 6px;
+  background: rgba(217, 119, 87, 0.12); color: var(--clay-ink); font-size: var(--t-sm); font-weight: 600;
+}
+.ec__sign { color: var(--muted); font-size: var(--t-sm); }
+.ec__notes { max-width: 72rem; margin: 2.5rem auto 0; padding-left: 1.2rem; display: grid; gap: 0.5rem; font-size: var(--t-sm); color: var(--muted); }
+
+/* ═════════ Little things ═════════ */
+.lt__count { margin: 1rem 0 0; font-size: var(--t-sm); color: var(--clay-ink); }
+.lt__grid { max-width: 72rem; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr)); gap: clamp(0.6rem, 1.6vw, 1.25rem); }
+@media (min-width: 900px) { .lt__grid { grid-template-columns: repeat(4, 1fr); } }
+.lt__card {
+  appearance: none; cursor: pointer; text-align: left; min-height: clamp(8.5rem, 22vw, 12rem);
+  display: grid; align-content: space-between; gap: 1.5rem;
+  padding: clamp(1rem, 2.5vw, 1.4rem); border-radius: 14px; border: 1px solid var(--line);
+  background: rgba(250, 249, 245, 0.55); color: var(--fg);
+  transition: background 0.4s var(--ease), border-color 0.4s, transform 0.4s var(--ease);
+}
+.lt__card:hover { transform: translateY(-2px); border-color: rgba(20, 20, 19, 0.25); }
+.lt__n { font-size: var(--t-sm); color: var(--clay-ink); font-variant-numeric: tabular-nums; }
+.lt__face { font-size: var(--t-sm); color: var(--muted); }
+.lt__card.is-open { background: var(--ivory); cursor: default; transform: none; }
+.lt__card.is-open .lt__face { font-family: var(--f-serif); font-size: clamp(1.02rem, 0.9rem + 0.6vw, 1.3rem); line-height: 1.35; color: var(--fg); animation: fadeIn 0.5s var(--ease); }
+
+/* ═════════ Letter ═════════ */
+.le__body { max-width: 40rem; margin: 0 auto; }
+.le__body p { margin: 0 0 1.6rem; font-family: var(--f-serif); font-weight: 350; font-size: clamp(1.2rem, 1rem + 0.8vw, 1.55rem); line-height: 1.65; }
+.le__greet { font-style: italic; }
+.le__sign { display: grid; gap: 0.2rem; margin-top: 3rem !important; }
+.le__name { font-family: var(--f-script); font-size: clamp(2.6rem, 2rem + 2vw, 3.6rem); line-height: 1; color: var(--kraft); }
+
+/* ═════════ Ending ═════════ */
+.en { display: grid; gap: clamp(6rem, 16vh, 10rem); justify-items: center; text-align: center; }
+.en__credits { width: 100%; max-width: 34rem; }
+.en__title { margin: 0 0 2.5rem; font-family: var(--f-serif); font-size: var(--t-xl); line-height: 1.1; }
+.en__credits dl { margin: 0; display: grid; gap: 1.6rem; }
+.en__credit { display: grid; gap: 0.25rem; }
+.en__credit dt { font-size: var(--t-xs); color: var(--muted); }
+.en__credit dd { margin: 0; font-family: var(--f-serif); font-size: var(--t-lg); line-height: 1.3; }
+.en__line { margin: 0; max-width: 22ch; font-family: var(--f-serif); font-weight: 350; font-size: var(--t-2xl); line-height: 1.1; letter-spacing: -0.02em; }
+.en__wish { display: grid; justify-items: center; gap: 1.4rem; width: 100%; max-width: 40rem; }
+.en__ask { margin: 0; font-family: var(--f-serif); font-size: var(--t-xl); line-height: 1.1; }
+.en__candles { display: grid; grid-template-columns: repeat(11, 1fr); gap: clamp(0.5rem, 2.2vw, 1rem) clamp(0.6rem, 2.6vw, 1.3rem); padding: 1rem 0; }
+.en__candle {
+  width: clamp(10px, 2.6vw, 14px); aspect-ratio: 1; border-radius: 50%; background: var(--clay);
+  box-shadow: 0 0 0 4px rgba(217, 119, 87, 0.14), 0 0 14px 2px rgba(217, 119, 87, 0.35);
+  animation: breathe 2.4s ease-in-out infinite; animation-delay: var(--d);
+  transition: background 0.4s, box-shadow 0.4s;
+}
+.en__candle.out { background: transparent; box-shadow: inset 0 0 0 1px rgba(20, 20, 19, 0.3); animation: none; }
+@keyframes breathe { 50% { box-shadow: 0 0 0 6px rgba(217, 119, 87, 0.08), 0 0 18px 4px rgba(217, 119, 87, 0.3); } }
+.en__help { margin: 0; max-width: 36ch; color: var(--muted); min-height: 3em; }
+.en__wish.is-done .en__help { font-family: var(--f-serif); font-style: italic; font-size: var(--t-lg); line-height: 1.4; color: var(--fg); }
+.en__sig { margin: 0; font-size: var(--t-sm); color: var(--muted); }
+
+@media (prefers-reduced-motion: reduce) {
+  .en__candle, .music.playing .bars i { animation: none !important; }
+}
+</file>
+
+<file path="app/layout.tsx">
+import type { Metadata, Viewport } from "next";
+// Self-hosted fonts (no Google request, works offline, faster on phones)
+import "@fontsource-variable/source-serif-4/opsz.css";
+import "@fontsource-variable/source-serif-4/opsz-italic.css";
+import "@fontsource-variable/hanken-grotesk/wght.css";
+import "@fontsource/caveat/latin-500.css";
+import "@fontsource/caveat/latin-700.css";
+import "./globals.css";
+
+export const metadata: Metadata = {
+  title: "Kira — a universe made for you",
+  description: "Happy birthday, Kira.",
+  robots: { index: false, follow: false },
+  icons: {
+    icon: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='34' fill='%23D97757'/></svg>",
+  },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: "#FAF9F5",
+};
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return (
+    <html lang="en">
+      <body>{children}</body>
+    </html>
+  );
+}
+</file>
+
+<file path="app/page.tsx">
+import Experience from "@/components/Experience";
+
+export default function Page() {
+  return <Experience />;
+}
+</file>
+
+<file path="components/chapters/ChEconomics.tsx">
+"use client";
+import { useEffect, useRef, useState } from "react";
+import { gsap, ScrollTrigger, MOTION_OK } from "@/lib/gsap";
+import { ledger, her, me } from "@/content/kira";
+import { Secret } from "@/components/system/Toast";
+
+const inr = (n: number) => "₹" + Math.abs(n).toLocaleString("en-IN");
+const net = ledger.pnl.reduce((s, r) => s + r.amount, 0);
+const Inf = () => <span className="inf">∞</span>;
+
+/** 05 — The economics of loving you, presented as a tidy annual report. */
+export function ChEconomics() {
+  const root = useRef<HTMLElement>(null);
+  const [years, setYears] = useState(10);
+  const [audited, setAudited] = useState(false);
+
+  useEffect(() => {
+    const ctx = gsap.context(() => {
+      gsap.utils.toArray<HTMLElement>(".ec__num").forEach((el) => {
+        const target = Number(el.dataset.value);
+        const o = { v: 0 };
+        ScrollTrigger.create({
+          trigger: el, start: "top 92%", once: true,
+          onEnter: () => gsap.to(o, {
+            v: Math.abs(target), duration: 1.4, ease: "power2.out",
+            onUpdate: () => { el.textContent = (target < 0 ? "−" : "") + inr(Math.round(o.v)); },
+          }),
+        });
+      });
+      gsap.matchMedia().add(MOTION_OK, () => {
+        gsap.from(".ec__card", {
+          opacity: 0, y: 30, stagger: 0.08, duration: 0.9, ease: "power3.out",
+          scrollTrigger: { trigger: ".ec__grid", start: "top 80%", once: true },
+        });
+      });
+    }, root);
+    return () => ctx.revert();
+  }, []);
+
+  // depreciation chart
+  const maxY = 50, cw = 600, ch = 220;
+  const book = (y: number) => Math.max(0, 100 - y * 2);
+  const ours = (y: number) => 100 * Math.pow(1.06, y);
+  const sx = (y: number) => 8 + (y / maxY) * (cw - 16);
+  const sy = (v: number, max: number) => ch - 16 - (v / max) * (ch - 40);
+  const maxV = ours(maxY);
+  const path = (f: (y: number) => number, to: number, scale: (v: number) => number) =>
+    Array.from({ length: to + 1 }, (_, y) => `${y ? "L" : "M"}${sx(y).toFixed(1)} ${scale(f(y)).toFixed(1)}`).join(" ");
+  const logScale = (v: number) => sy(Math.log(v / 100 + 1), Math.log(maxV / 100 + 1));
+  const bookScale = (v: number) => sy(v / 100, 1) * 0.5 + (ch - 16) * 0.5;
+
+  return (
+    <section id="economics" className="chapter ec" data-chapter="Economics" data-theme="pampas" ref={root}>
+      <header className="sec-head">
+        <p className="sec-num">05</p>
+        <div>
+          <h2 className="sec-title">The economics of loving you</h2>
+          <p className="sec-lede">
+            Annual report for the year ending 3 December 2026. Prepared by {me.name}, an unqualified accountant, for {her.name}, a future CMA who will absolutely find the mistakes.
+          </p>
+        </div>
+        <Secret note="These statements have not been reviewed by a real CMA. Yet." style={{ right: 0, top: 0 }} />
+      </header>
+
+      <div className="ec__grid">
+        <article className="ec__card">
+          <h3>Balance sheet</h3>
+          <p className="ec__sub">Assets</p>
+          {ledger.assets.map((r) => <div className="ec__row" key={r.label}><span>{r.label}</span><b><Inf /></b></div>)}
+          <p className="ec__sub">Liabilities</p>
+          {ledger.liabilities.map((r) => <div className="ec__row" key={r.label}><span>{r.label}</span><b><Inf /></b></div>)}
+          <div className="ec__row ec__total"><span>Equity</span><b className="ec__you">you</b></div>
+        </article>
+
+        <article className="ec__card">
+          <h3>Happiness, profit and loss</h3>
+          {ledger.pnl.map((r) => (
+            <div className="ec__row" key={r.label}>
+              <span>{r.label}</span>
+              <b className={`ec__num${r.amount < 0 ? " neg" : ""}`} data-value={r.amount}>{(r.amount < 0 ? "−" : "") + inr(r.amount)}</b>
+            </div>
+          ))}
+          <div className="ec__row ec__total">
+            <span>Net happiness</span>
+            <b className="ec__num" data-value={net}>{inr(net)}</b>
+          </div>
+          <p className="ec__fine">Retained in full. No dividends will ever be paid to anyone else.</p>
+        </article>
+
+        <article className="ec__card ec__wide">
+          <div className="ec__chartHead">
+            <div>
+              <h3>Depreciation schedule</h3>
+              <p className="ec__fine">Textbooks say every asset loses value over time. Move the slider to test that.</p>
+            </div>
+            <dl className="ec__stats">
+              <div><dt>Years from today</dt><dd>{years}</dd></div>
+              <div><dt>Depreciation charged</dt><dd>₹0</dd></div>
+              <div><dt>Return on emotional investment</dt><dd><Inf /></dd></div>
+            </dl>
+          </div>
+          <svg viewBox={`0 0 ${cw} ${ch}`} className="ec__chart" role="img"
+            aria-label={`After ${years} years a textbook asset is worth ${book(years)} percent; my love keeps growing.`}>
+            {[0.25, 0.5, 0.75].map((g) => <line key={g} x1="8" x2={cw - 8} y1={16 + g * (ch - 40)} y2={16 + g * (ch - 40)} className="grid" />)}
+            <path d={path(book, maxY, bookScale)} className="book" />
+            <path d={path(ours, years, logScale)} className="ours" />
+            <circle cx={sx(years)} cy={logScale(ours(years))} r="5" className="dot" />
+          </svg>
+          <div className="ec__legend"><span className="l-ours">My love for you</span><span className="l-book">A textbook asset</span></div>
+          <input className="ec__range" type="range" min={0} max={maxY} value={years} onChange={(e) => setYears(Number(e.target.value))} aria-label="Years from today" />
+        </article>
+
+        <article className="ec__card ec__wide ec__audit">
+          <h3>Auditor&rsquo;s opinion</h3>
+          {!audited ? (
+            <button className="btn-solid" onClick={() => setAudited(true)}>Request the opinion</button>
+          ) : (
+            <div className="ec__report">
+              <p className="ec__stamp">Unqualified opinion</p>
+              {ledger.audit.map((t) => <p key={t}>{t}</p>)}
+              <p className="ec__sign">{me.name}, auditor (extremely biased)</p>
+            </div>
+          )}
+        </article>
+      </div>
+
+      <ol className="ec__notes">
+        {ledger.footnotes.map((f) => <li key={f}>{f}</li>)}
+      </ol>
+    </section>
+  );
+}
+</file>
+
+<file path="components/chapters/ChEnding.tsx">
+"use client";
+import { useEffect, useRef, useState } from "react";
+import { gsap, MOTION_OK } from "@/lib/gsap";
+import { credits, finalLine, secretWish, her, me } from "@/content/kira";
+import { scrollToTarget } from "@/lib/scroll";
+
+/** 07 — Credits, the last line, and 22 small candles to blow out. */
+export function ChEnding() {
+  const root = useRef<HTMLElement>(null);
+  const [out, setOut] = useState(0);
+  const [blowing, setBlowing] = useState(false);
+  const n = her.turning;
+  const done = out >= n;
+
+  useEffect(() => {
+    const ctx = gsap.context(() => {
+      gsap.matchMedia().add(MOTION_OK, () => {
+        gsap.from(".en__credit", {
+          opacity: 0, y: 14, stagger: 0.08, duration: 0.7, ease: "power2.out",
+          scrollTrigger: { trigger: ".en__credits", start: "top 80%", once: true },
+        });
+        gsap.fromTo(".en__line", { opacity: 0.15 }, {
+          opacity: 1, ease: "none", scrollTrigger: { trigger: ".en__line", start: "top 85%", end: "top 45%", scrub: true },
+        });
+      });
+    }, root);
+    return () => ctx.revert();
+  }, []);
+
+  const blow = () => {
+    if (blowing || done) return;
+    setBlowing(true);
+    for (let k = 1; k <= n; k++) setTimeout(() => setOut(k), 80 * k);
+    setTimeout(() => setBlowing(false), 80 * n + 50);
+  };
+
+  const replay = () => {
+    scrollToTarget(0);
+    setTimeout(() => setOut(0), 2500);
+  };
+
+  return (
+    <section id="ending" className="chapter en" data-chapter="The end" data-theme="ivory" ref={root}>
+      <div className="en__credits">
+        <p className="en__title">A universe made for you</p>
+        <dl>
+          {credits.map((c) => (
+            <div className="en__credit" key={c.role}><dt>{c.role}</dt><dd>{c.name}</dd></div>
+          ))}
+        </dl>
+      </div>
+
+      <p className="en__line">{finalLine}</p>
+
+      <div className={`en__wish${done ? " is-done" : ""}`}>
+        <p className="en__ask">{done ? `Happy birthday, ${her.name}.` : "Make a wish first."}</p>
+        <div className="en__candles" role="img" aria-label={`${n - out} of ${n} candles still lit`}>
+          {Array.from({ length: n }, (_, i) => (
+            <span key={i} className={`en__candle${i < out ? " out" : ""}`} style={{ "--d": `${(i % 5) * 0.2}s` } as React.CSSProperties} />
+          ))}
+        </div>
+        <p className="en__help" aria-live="polite">{done ? secretWish : `${n} candles, one for every year.`}</p>
+        {!done ? (
+          <button className="btn-solid" onClick={blow} disabled={blowing}>Blow out the candles</button>
+        ) : (
+          <button className="btn-quiet" onClick={replay}>Start again from the top</button>
+        )}
+      </div>
+
+      <p className="en__sig">Made in {me.city}, for {her.name}.</p>
+    </section>
+  );
+}
+</file>
+
+<file path="components/chapters/ChFavourites.tsx">
+"use client";
+import { useEffect, useRef } from "react";
+import { gsap, MOTION_OK } from "@/lib/gsap";
+import { exhibits, photo } from "@/content/kira";
+
+/** 03 — Five favourites, each given room to breathe, with a short wall label. */
+export function ChFavourites() {
+  const root = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const ctx = gsap.context(() => {
+      gsap.matchMedia().add(MOTION_OK, () => {
+        gsap.utils.toArray<HTMLElement>(".fav__row").forEach((row) => {
+          gsap.fromTo(row.querySelector(".fav__img"),
+            { clipPath: "inset(12% 8% 12% 8% round 10px)" },
+            { clipPath: "inset(0% 0% 0% 0% round 10px)", ease: "none", scrollTrigger: { trigger: row, start: "top 90%", end: "center 55%", scrub: true } });
+          gsap.fromTo(row.querySelector(".fav__img img"),
+            { scale: 1.12 },
+            { scale: 1, ease: "none", scrollTrigger: { trigger: row, start: "top bottom", end: "bottom top", scrub: true } });
+          gsap.from(row.querySelectorAll(".fav__text > *"), {
+            opacity: 0, y: 20, stagger: 0.08, duration: 0.8, ease: "power2.out",
+            scrollTrigger: { trigger: row, start: "top 70%", once: true },
+          });
+        });
+      });
+    }, root);
+    return () => ctx.revert();
+  }, []);
+
+  return (
+    <section id="favourites" className="chapter fav" data-chapter="Favourites" data-theme="pampas" ref={root}>
+      <header className="sec-head">
+        <p className="sec-num">03</p>
+        <div>
+          <h2 className="sec-title">The world through my eyes</h2>
+          <p className="sec-lede">If I could only keep five, I&rsquo;d keep these. A small exhibition with one visitor.</p>
+        </div>
+      </header>
+
+      <div className="fav__list">
+        {exhibits.map((w, i) => {
+          const p = photo(w.photo);
+          return (
+            <article className="fav__row" key={i}>
+              <figure className="fav__img" style={{ aspectRatio: "4 / 5", backgroundColor: p.color }}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={p.full} alt={w.title} loading="lazy" decoding="async" />
+              </figure>
+              <div className="fav__text">
+                <p className="fav__no">No. {i + 1}</p>
+                <h3>{w.title}</h3>
+                <p className="fav__medium">{w.medium}</p>
+                <p className="fav__note">{w.note}</p>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+    </section>
+  );
+}
+</file>
+
+<file path="components/chapters/ChLetter.tsx">
+"use client";
+import { useEffect, useRef } from "react";
+import { gsap, MOTION_OK } from "@/lib/gsap";
+import { letter } from "@/content/kira";
+
+/** 06 — The letter. No tricks: big type on a dark page, each paragraph comes up as she reaches it. */
+export function ChLetter() {
+  const root = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const ctx = gsap.context(() => {
+      gsap.matchMedia().add(MOTION_OK, () => {
+        gsap.utils.toArray<HTMLElement>(".le__body > *").forEach((p) => {
+          gsap.fromTo(p, { opacity: 0.15 }, {
+            opacity: 1, ease: "none",
+            scrollTrigger: { trigger: p, start: "top 85%", end: "top 50%", scrub: true },
+          });
+        });
+      });
+    }, root);
+    return () => ctx.revert();
+  }, []);
+
+  return (
+    <section id="letter" className="chapter le" data-chapter="A letter" data-theme="slate" ref={root}>
+      <header className="sec-head">
+        <p className="sec-num">07</p>
+        <div>
+          <h2 className="sec-title">A letter</h2>
+          <p className="sec-lede">Read this one slowly.</p>
+        </div>
+      </header>
+
+      <article className="le__body">
+        <p className="le__greet">{letter.greeting}</p>
+        {letter.paragraphs.map((t) => <p key={t}>{t}</p>)}
+        <p className="le__sign">
+          <span>{letter.signOff}</span>
+          <span className="le__name">{letter.signature}</span>
+        </p>
+      </article>
+    </section>
+  );
+}
+</file>
+
+<file path="components/chapters/ChLittleThings.tsx">
+"use client";
+import { useEffect, useRef, useState } from "react";
+import { gsap, MOTION_OK } from "@/lib/gsap";
+import { littleThings } from "@/content/kira";
+
+/** 05 — Little things. Like a box of kaju katli: one at a time. Tap a card to open it. */
+export function ChLittleThings() {
+  const root = useRef<HTMLElement>(null);
+  const [opened, setOpened] = useState<number[]>([]);
+
+  useEffect(() => {
+    const ctx = gsap.context(() => {
+      gsap.matchMedia().add(MOTION_OK, () => {
+        gsap.from(".lt__card", {
+          opacity: 0, y: 30, stagger: 0.06, duration: 0.8, ease: "power3.out",
+          scrollTrigger: { trigger: ".lt__grid", start: "top 80%", once: true },
+        });
+      });
+    }, root);
+    return () => ctx.revert();
+  }, []);
+
+  const toggle = (i: number) => setOpened((o) => (o.includes(i) ? o : [...o, i]));
+  const all = opened.length === littleThings.length;
+
+  return (
+    <section id="little-things" className="chapter lt" data-chapter="Little things" data-theme="oat" ref={root}>
+      <header className="sec-head">
+        <p className="sec-num">06</p>
+        <div>
+          <h2 className="sec-title">{littleThings.length} little things</h2>
+          <p className="sec-lede">Like a box of kaju katli, Kajukatli: one at a time. Tap a card to open it.</p>
+          <p className="lt__count" aria-live="polite">
+            {all ? "All opened. There are a thousand more where these came from." : `${opened.length} of ${littleThings.length} opened`}
+          </p>
+        </div>
+      </header>
+
+      <div className="lt__grid">
+        {littleThings.map((t, i) => {
+          const isOpen = opened.includes(i);
+          return (
+            <button
+              key={i}
+              className={`lt__card${isOpen ? " is-open" : ""}`}
+              onClick={() => toggle(i)}
+              aria-expanded={isOpen}
+              aria-label={isOpen ? t : `Open little thing ${i + 1}`}
+            >
+              <span className="lt__n">{String(i + 1).padStart(2, "0")}</span>
+              <span className="lt__face">{isOpen ? t : "Tap to open"}</span>
+            </button>
+          );
+        })}
+      </div>
+    </section>
+  );
+}
+</file>
+
+<file path="components/chapters/ChOpening.tsx">
+"use client";
+import { useEffect, useRef, useState } from "react";
+import { gsap, MOTION_OK } from "@/lib/gsap";
+import { her } from "@/content/kira";
+import { whisper } from "@/components/system/Toast";
+
+const QUOTE = "Out of all the days in the calendar this one will always be my favourite";
+
+/**
+ * 01 — Opening. A pinned page of type: the quote darkens word by word
+ * as she scrolls, then gives way to the birthday line.
+ */
+export function ChOpening() {
+  const root = useRef<HTMLElement>(null);
+  const [nick, setNick] = useState<string | null>(null);
+  const taps = useRef(0);
+  const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
+
+  useEffect(() => {
+    const ctx = gsap.context(() => {
+      gsap.matchMedia().add(MOTION_OK, () => {
+        const words = gsap.utils.toArray<HTMLElement>(".op__quote .w");
+        gsap.set(words, { opacity: 0.16 });
+        gsap.set(".op__wish > *", { opacity: 0, y: 24 });
+        gsap.timeline({
+          scrollTrigger: { trigger: root.current, start: "top top", end: "+=200%", scrub: 0.6, pin: ".op__stage" },
+        })
+          .to(words, { opacity: 1, stagger: 0.1, duration: 0.3, ease: "none" })
+          .to(".op__hint", { opacity: 0, duration: 0.2 }, 0)
+          .to(".op__quote", { opacity: 0, y: -40, duration: 0.6 }, "+=0.4")
+          .to(".op__wish > *", { opacity: 1, y: 0, stagger: 0.15, duration: 0.6, ease: "power2.out" }, "-=0.2")
+          .to({}, { duration: 0.6 });
+      });
+    }, root);
+    return () => { ctx.revert(); clearTimeout(timer.current); };
+  }, []);
+
+  const tapName = () => {
+    const list = her.nicknames;
+    setNick(list[taps.current++ % list.length]);
+    if (taps.current === list.length) whisper("All of them are you. All of them are mine.");
+    clearTimeout(timer.current);
+    timer.current = setTimeout(() => setNick(null), 1500);
+  };
+
+  return (
+    <section id="opening" className="chapter op" data-chapter="Opening" data-theme="ivory" ref={root}>
+      <div className="op__stage">
+        <p className="op__quote" aria-label={QUOTE}>
+          {QUOTE.split(" ").map((w, i) => <span key={i} className="w" aria-hidden="true">{w} </span>)}
+        </p>
+
+        <div className="op__wish">
+          <p className="op__date">3 December 2026</p>
+          <h1 className="op__title">
+            Happy birthday{" "}
+            <span className="op__nowrap"><button className="op__name" onClick={tapName} aria-label={`${her.name} Tap for a secret.`}>
+              <span className={nick ? "is-hidden" : ""}>{her.name}</span>
+              {nick && <span className="op__nick" aria-hidden="true">{nick}</span>}
+            </button> </span>
+          </h1>
+          <p className="op__sub">You&rsquo;re {her.turning} today this is a small website about you a present for you take your time</p>
+        </div>
+
+        <p className="op__hint" aria-hidden="true">Scroll slowly</p>
+      </div>
+    </section>
+  );
+}
+</file>
+
+<file path="components/chapters/ChPhotos.tsx">
+"use client";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { gsap, MOTION_OK } from "@/lib/gsap";
+import { photos } from "@/content/kira";
+import { Lightbox, PhotoIndex } from "@/components/system/Lightbox";
+import { Secret } from "@/components/system/Toast";
+
+/** Column count by width: 2 on phones, 3 on tablets, 4 on desktop. */
+function useColumns() {
+  const [cols, setCols] = useState(4);
+  useEffect(() => {
+    const qs = [window.matchMedia("(max-width: 599px)"), window.matchMedia("(max-width: 1023px)")];
+    const read = () => setCols(qs[0].matches ? 2 : qs[1].matches ? 3 : 4);
+    read();
+    qs.forEach((q) => q.addEventListener("change", read));
+    return () => qs.forEach((q) => q.removeEventListener("change", read));
+  }, []);
+  return cols;
+}
+
+/**
+ * 02 — Every photo, calm and in full colour. Photos are dealt into
+ * columns that drift at slightly different speeds as she scrolls,
+ * so the wall feels alive without anything overlapping.
+ */
+export function ChPhotos() {
+  const root = useRef<HTMLElement>(null);
+  const cols = useColumns();
+  const [open, setOpen] = useState<number | null>(null);
+  const [indexOpen, setIndexOpen] = useState(false);
+
+  const columns = useMemo(() => {
+    const out: { i: number }[][] = Array.from({ length: cols }, () => []);
+    photos.forEach((_, i) => out[i % cols].push({ i }));
+    return out;
+  }, [cols]);
+
+  useEffect(() => {
+    const ctx = gsap.context(() => {
+      gsap.matchMedia().add(MOTION_OK, () => {
+        gsap.utils.toArray<HTMLElement>(".ph__col").forEach((col, c) => {
+          const drift = c % 2 === 0 ? -60 : 60;
+          gsap.fromTo(col, { y: -drift }, {
+            y: drift, ease: "none",
+            scrollTrigger: { trigger: ".ph__wall", start: "top bottom", end: "bottom top", scrub: true },
+          });
+        });
+        gsap.utils.toArray<HTMLElement>(".ph__item").forEach((el) => {
+          gsap.from(el, { opacity: 0, y: 30, duration: 0.9, ease: "power3.out", scrollTrigger: { trigger: el, start: "top 92%", once: true } });
+        });
+      });
+    }, root);
+    return () => ctx.revert();
+  }, [cols]);
+
+  return (
+    <section id="photos" className="chapter ph" data-chapter="Photos" data-theme="ivory" ref={root}>
+      <header className="sec-head">
+        <p className="sec-num">02</p>
+        <div>
+          <h2 className="sec-title">{photos.length} frames of you</h2>
+          <p className="sec-lede">
+            I kept every one of these some because you look beautiful most because I remember exactly how I felt when I first saw them tap any photo to see it properly
+          </p>
+          <button className="btn-quiet" onClick={() => setIndexOpen(true)}>View all as a grid</button>
+        </div>
+        <Secret note="You were the reason my gallery ran out of storage." style={{ right: 0, top: 0 }} />
+      </header>
+
+      <div className="ph__wall" style={{ "--cols": cols } as React.CSSProperties}>
+        {columns.map((col, c) => (
+          <div className="ph__col" key={c}>
+            {col.map(({ i }) => {
+              const p = photos[i];
+              return (
+                <button key={p.thumb} className="ph__item" onClick={() => setOpen(i)} aria-label={`Open photo ${p.n}`}>
+                  <span className="ph__frame" style={{ aspectRatio: `${p.w} / ${p.h}`, backgroundColor: p.color }}>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={p.md}
+                      alt={p.caption}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </span>
+                  <span className="ph__cap">{String(p.n).padStart(2, "0")}</span>
+                </button>
+              );
+            })}
+          </div>
+        ))}
+      </div>
+
+      <PhotoIndex items={photos} open={indexOpen} onPick={setOpen} onClose={() => setIndexOpen(false)} />
+      <Lightbox items={photos} index={open} onChange={setOpen} onClose={() => setOpen(null)} />
+    </section>
+  );
+}
+</file>
+
+<file path="components/chapters/ChStory.tsx">
+"use client";
+import { useEffect, useRef } from "react";
+import { gsap, ScrollTrigger, MOTION_OK } from "@/lib/gsap";
+import { memories, photo } from "@/content/kira";
+
+/** 04 — How we got here. A single line fills as she reads down the story. */
+export function ChStory() {
+  const root = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const ctx = gsap.context(() => {
+      gsap.fromTo(".st__fill", { scaleY: 0 }, {
+        scaleY: 1, ease: "none",
+        scrollTrigger: { trigger: ".st__list", start: "top 60%", end: "bottom 60%", scrub: true },
+      });
+      gsap.utils.toArray<HTMLElement>(".st__item").forEach((item) => {
+        ScrollTrigger.create({ trigger: item, start: "top 60%", toggleClass: { targets: item, className: "is-on" } });
+      });
+      gsap.matchMedia().add(MOTION_OK, () => {
+        gsap.utils.toArray<HTMLElement>(".st__item").forEach((item) => {
+          gsap.from(item.querySelectorAll(".st__body > *"), {
+            opacity: 0, y: 16, stagger: 0.08, duration: 0.7, ease: "power2.out",
+            scrollTrigger: { trigger: item, start: "top 80%", once: true },
+          });
+        });
+      });
+    }, root);
+    return () => ctx.revert();
+  }, []);
+
+  return (
+    <section id="story" className="chapter st" data-chapter="Our story" data-theme="ivory" ref={root}>
+      <header className="sec-head">
+        <p className="sec-num">04</p>
+        <div>
+          <h2 className="sec-title">How we got here</h2>
+          <p className="sec-lede">Not every chapter was easy. Every one of them led to you.</p>
+        </div>
+      </header>
+
+      <div className="st__list">
+        <span className="st__rail" aria-hidden="true"><span className="st__fill" /></span>
+        <ol>
+        {memories.map((m, i) => (
+          <li className="st__item" key={i}>
+            <span className="st__dot" aria-hidden="true" />
+            <div className="st__body">
+              <p className="st__when">{m.when}</p>
+              <h3>{m.title}</h3>
+              <p className="st__text">{m.body}</p>
+              {m.photo && (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img className="st__photo" src={photo(m.photo).md} alt={m.title} loading="lazy" />
+              )}
+            </div>
+          </li>
+        ))}
+        </ol>
+      </div>
+    </section>
+  );
+}
+</file>
+
+<file path="components/chapters/ChTrain.tsx">
+"use client";
+import { useEffect, useRef, useState } from "react";
+import { gsap, MOTION_OK } from "@/lib/gsap";
+import { trainPhotos } from "@/content/kira";
+import MarqueeAlongSvgPath from "@/components/train/MarqueeAlongSvgPath";
+import { Lightbox } from "@/components/system/Lightbox";
+
+// The original curve from the template's photo line, unchanged.
+const TRACK =
+  "M1 209.434C58.5872 255.935 387.926 325.938 482.583 209.434C600.905 63.8051 525.516 -43.2211 427.332 19.9613C329.149 83.1436 352.902 242.723 515.041 267.302C644.752 286.966 943.56 181.94 995 156.5";
+
+/** About this many carriages are on the track at any moment. */
+const SLOTS = 24;
+
+/**
+ * 01 — The photo train. One track, one train carrying every photo.
+ * If there are more photos than fit on the track, the train is simply longer:
+ * the rest wait off-screen and roll on one after another.
+ * Drag to push it along, hover to slow it down, tap a carriage to open it.
+ */
+export function ChTrain() {
+  const root = useRef<HTMLElement>(null);
+  const [open, setOpen] = useState<number | null>(null);
+
+  const cars = trainPhotos;
+  // very few photos? repeat them so the track never looks empty
+  const repeat = cars.length < 14 ? Math.ceil(14 / cars.length) : 1;
+  const size = Math.min(1, Math.sqrt(22 / Math.min(cars.length * repeat, SLOTS)));
+
+  useEffect(() => {
+    const ctx = gsap.context(() => {
+      gsap.matchMedia().add(MOTION_OK, () => {
+        gsap.set(".train__track", { strokeDasharray: 1, strokeDashoffset: 1 });
+        gsap.set(".train__car", { opacity: 0, scale: 0.8 });
+        gsap.timeline({ scrollTrigger: { trigger: ".train__wrap", start: "top 75%", once: true } })
+          .to(".train__track", { strokeDashoffset: 0, duration: 1.8, ease: "power2.inOut" })
+          .to(".train__car", { opacity: 1, scale: 1, stagger: { each: 0.02, from: "start" }, duration: 0.5, ease: "power2.out" }, 0.5);
+      });
+    }, root);
+    return () => ctx.revert();
+  }, []);
+
+  return (
+    <section id="train" className="chapter train" data-chapter="Photo train" data-theme="ivory" ref={root}>
+      <header className="sec-head">
+        <p className="sec-num">01</p>
+        <div>
+          <h2 className="sec-title">The photo train</h2>
+          <p className="sec-lede">
+            {cars.length === 22 ? "                           " : `                                         `}                                                                                                 
+          </p>
+        </div>
+      </header>
+
+      <div className="train__wrap" style={{ "--car": size } as React.CSSProperties}>
+        <MarqueeAlongSvgPath
+          path={TRACK}
+          viewBox="0 0 996 330"
+          baseVelocity={4}
+          repeat={repeat}
+          visibleSlots={SLOTS}
+          rotate="upright"
+          onItemTap={(k) => setOpen(k)}
+          paused={open !== null}
+          className="train__rail"
+        >
+          {cars.map((p) => (
+            <figure key={p.thumb} className="train__car">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={p.thumb} alt={p.caption} draggable={false} loading="lazy" decoding="async" style={{ backgroundColor: p.color }} />
+            </figure>
+          ))}
+        </MarqueeAlongSvgPath>
+      </div>
+
+      <Lightbox items={cars} index={open} onChange={setOpen} onClose={() => setOpen(null)} />
+    </section>
+  );
+}
+</file>
+
+<file path="components/system/ChapterNav.tsx">
+"use client";
+import { useEffect, useRef, useState } from "react";
+import { gsap, ScrollTrigger } from "@/lib/gsap";
+import { scrollToTarget } from "@/lib/scroll";
+
+type Chap = { id: string; title: string };
+
+/** Right-hand chapter rail on desktop, hairline progress + chapter name on phones. */
+export function ChapterNav() {
+  const [chaps, setChaps] = useState<Chap[]>([]);
+  const [active, setActive] = useState(0);
+  const barRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const sections = Array.from(document.querySelectorAll<HTMLElement>("[data-chapter]"));
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- read once from the DOM after mount
+    setChaps(sections.map((s) => ({ id: s.id, title: s.dataset.chapter || "" })));
+
+    const triggers = sections.map((s, i) =>
+      ScrollTrigger.create({
+        trigger: s, start: "top 55%", end: "bottom 55%",
+        onToggle: (self) => self.isActive && setActive(i),
+      })
+    );
+    const bar = gsap.to(barRef.current, {
+      scaleX: 1, ease: "none",
+      scrollTrigger: { start: 0, end: "max", scrub: 0.3 },
+    });
+    return () => { triggers.forEach((t) => t.kill()); bar.scrollTrigger?.kill(); bar.kill(); };
+  }, []);
+
+  return (
+    <>
+      <nav aria-label="Chapters">
+        <ol className="chapnav">
+          {chaps.map((c, i) => (
+            <li key={c.id} className={i === active ? "active" : ""}>
+              <button onClick={() => scrollToTarget(`#${c.id}`)} aria-current={i === active ? "step" : undefined}>
+                <span className="tick" />
+                <span className="label">{String(i + 1).padStart(2, "0")} {c.title}</span>
+              </button>
+            </li>
+          ))}
+        </ol>
+      </nav>
+      <div className="progress-mobile" aria-hidden="true">
+        <div className="bar" ref={barRef} />
+        <div className="name">{chaps[active] ? `${String(active + 1).padStart(2, "0")} ${chaps[active].title}` : ""}</div>
+      </div>
+    </>
+  );
+}
+</file>
+
+<file path="components/system/Gate.tsx">
+"use client";
+import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
+import { gsap } from "@/lib/gsap";
+import { her, unlockAt, photos, exhibits, photo } from "@/content/kira";
+
+type Phase = "pending" | "locked" | "loading" | "ready" | "open";
+const pad = (n: number) => String(n).padStart(2, "0");
+
+function preload(srcs: string[], onEach: () => void) {
+  return Promise.all(srcs.map((src) => new Promise<void>((res) => {
+    const img = new Image();
+    img.onload = img.onerror = () => { onEach(); res(); };
+    img.src = src;
+  })));
+}
+
+/**
+ * A quiet front door: countdown while locked, then a single line that
+ * fills as the first photos load, then "Open". That tap starts the song.
+ * The story mounts (invisible) underneath while loading, so every scroll
+ * effect is measured before she sees it.
+ */
+export function Gate({ children, onBegin }: { children: ReactNode; onBegin: () => void }) {
+  const [phase, setPhase] = useState<Phase>("pending");
+  const [left, setLeft] = useState(0);
+  const [progress, setProgress] = useState(0);
+  const [showPreview, setShowPreview] = useState(false);
+  const gateRef = useRef<HTMLDivElement>(null);
+  const target = new Date(unlockAt).getTime();
+
+  useEffect(() => {
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    const preview = new URLSearchParams(location.search).has("preview");
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- client-only decision (needs URL + clock)
+    setShowPreview(process.env.NODE_ENV !== "production" || preview);
+    const remaining = target - Date.now();
+    if (remaining <= 0 || preview) setPhase("loading");
+    else { setLeft(remaining); setPhase("locked"); }
+  }, [target]);
+
+  useEffect(() => {
+    if (phase !== "locked") return;
+    const id = setInterval(() => {
+      const r = target - Date.now();
+      if (r <= 0) { clearInterval(id); setPhase("loading"); } else setLeft(r);
+    }, 1000);
+    return () => clearInterval(id);
+  }, [phase, target]);
+
+  useEffect(() => {
+    if (phase !== "loading") return;
+    const srcs = Array.from(new Set([
+      ...photos.slice(0, 18).map((p) => p.thumb),
+      ...exhibits.slice(0, 2).map((e) => photo(e.photo).full),
+    ]));
+    let loaded = 0, done = false, shown = 0, raf = 0;
+    const start = performance.now();
+    preload(srcs, () => { loaded++; }).then(() => { done = true; });
+    const tick = () => {
+      const timeP = Math.min(1, (performance.now() - start) / 1800);
+      const goal = Math.min(timeP, done ? 1 : loaded / srcs.length);
+      shown += (goal - shown) * 0.12;
+      setProgress(shown);
+      if (shown > 0.995 && done && timeP >= 1) { setProgress(1); setPhase("ready"); return; }
+      raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [phase]);
+
+  useEffect(() => {
+    const root = document.documentElement;
+    root.classList.toggle("is-gated", phase !== "open");
+    root.style.overflow = phase === "open" ? "" : "hidden";
+  }, [phase]);
+
+  const open = useCallback(() => {
+    onBegin(); // inside the click → allowed to start audio on iOS
+    window.scrollTo(0, 0);
+    const finish = () => {
+      setPhase("open");
+      requestAnimationFrame(() => window.dispatchEvent(new Event("kira:open")));
+    };
+    const el = gateRef.current;
+    if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return finish();
+    gsap.timeline({ onComplete: finish })
+      .to(el.querySelector(".gate__inner"), { opacity: 0, y: -10, duration: 0.5, ease: "power2.in" })
+      .to(el, { opacity: 0, duration: 0.7, ease: "power1.inOut" });
+  }, [onBegin]);
+
+  const days = Math.floor(left / 86400000);
+  const hours = Math.floor((left / 3600000) % 24);
+  const mins = Math.floor((left / 60000) % 60);
+  const secs = Math.floor((left / 1000) % 60);
+  const mountStory = phase === "loading" || phase === "ready" || phase === "open";
+
+  return (
+    <>
+      {mountStory && children}
+      {phase !== "open" && (
+        <div className="gate" ref={gateRef} role="dialog" aria-modal="true" aria-label="Welcome">
+          <div className="gate__inner">
+            <p className="gate__for">For My Love My {her.name}</p>
+
+            {phase === "locked" && (
+              <>
+                <div className="gate__timer" role="timer">
+                  <div><b>{pad(days)}</b><span>days</span></div>
+                  <div><b>{pad(hours)}</b><span>hours</span></div>
+                  <div><b>{pad(mins)}</b><span>minutes</span></div>
+                  <div><b>{pad(secs)}</b><span>seconds</span></div>
+                </div>
+              </>
+            )}
+
+            {(phase === "loading" || phase === "ready") && (
+              <>
+                <h1 className="gate__title">Twenty-two years<br />and counting</h1>
+                <div className="gate__bar" aria-hidden="true"><i style={{ transform: `scaleX(${progress})` }} /></div>
+                <button className="btn-solid gate__open" onClick={open} disabled={phase !== "ready"}>
+                  {phase === "ready" ? "Open" : "Preparing"}
+                </button>
+              </>
+            )}
+          </div>
+
+          {phase === "locked" && showPreview && (
+            <button className="gate__preview" onClick={() => setPhase("loading")}>Preview (only you see this)</button>
+          )}
+        </div>
+      )}
+    </>
+  );
+}
+</file>
+
+<file path="components/system/Lightbox.tsx">
+"use client";
+import { useCallback, useEffect, useRef, useSyncExternalStore, type ReactNode } from "react";
+import { createPortal } from "react-dom";
+import { AnimatePresence, motion } from "motion/react";
+import { lockScroll } from "@/lib/scroll";
+import type { Photo } from "@/content/kira";
+
+/** Overlays live on <body> so no section's stacking context can cover them. */
+const noop = () => () => {};
+function ToBody({ children }: { children: ReactNode }) {
+  const client = useSyncExternalStore(noop, () => true, () => false);
+  return client ? createPortal(children, document.body) : null;
+}
+
+/** Full-size photo viewer: swipe, arrow keys, Esc. Neighbours are preloaded. */
+export function Lightbox({
+  items, index, onChange, onClose,
+}: { items: Photo[]; index: number | null; onChange: (i: number) => void; onClose: () => void }) {
+  const open = index !== null;
+  const closeBtn = useRef<HTMLButtonElement>(null);
+  const touchX = useRef<number | null>(null);
+
+  const step = useCallback(
+    (d: number) => index !== null && onChange((index + d + items.length) % items.length),
+    [index, items.length, onChange]
+  );
+
+  useEffect(() => {
+    if (!open) return;
+    lockScroll(true);
+    closeBtn.current?.focus();
+    const key = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onClose();
+      if (e.key === "ArrowRight") step(1);
+      if (e.key === "ArrowLeft") step(-1);
+    };
+    window.addEventListener("keydown", key);
+    return () => { window.removeEventListener("keydown", key); lockScroll(false); };
+  }, [open, onClose, step]);
+
+  // warm up the next and previous photo
+  useEffect(() => {
+    if (index === null) return;
+    [1, -1].forEach((d) => { const img = new Image(); img.src = items[(index + d + items.length) % items.length].full; });
+  }, [index, items]);
+
+  const item = index !== null ? items[index] : null;
+
+  return (
+    <ToBody>
+    <AnimatePresence>
+      {item && (
+        <motion.div
+          className="lightbox"
+          role="dialog" aria-modal="true" aria-label={`Photo ${item.n}: ${item.caption}`}
+          initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
+          onClick={onClose}
+          onTouchStart={(e) => (touchX.current = e.touches[0].clientX)}
+          onTouchEnd={(e) => {
+            if (touchX.current === null) return;
+            const dx = e.changedTouches[0].clientX - touchX.current;
+            if (Math.abs(dx) > 50) step(dx < 0 ? 1 : -1);
+            touchX.current = null;
+          }}
+        >
+          <motion.figure
+            key={item.full}
+            className="lightbox__card"
+            initial={{ y: 30, scale: 0.94, opacity: 0 }}
+            animate={{ y: 0, scale: 1, opacity: 1 }}
+            exit={{ y: 10, opacity: 0 }}
+            transition={{ type: "spring", damping: 22, stiffness: 200 }}
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="lightbox__img" style={{
+              aspectRatio: `${item.w} / ${item.h}`,
+              width: `min(92vw, 60rem, calc(74svh * ${(item.w / item.h).toFixed(4)}))`,
+              backgroundColor: item.color,
+              backgroundImage: `url(${item.thumb})`,
+            }}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={item.full} alt={item.caption} decoding="async" />
+            </div>
+            <figcaption><span className="hand">{item.caption}</span></figcaption>
+          </motion.figure>
+          <div className="lightbox__bar" onClick={(e) => e.stopPropagation()}>
+            <button onClick={() => step(-1)} aria-label="Previous photo">‹</button>
+            <span>{String(index! + 1).padStart(2, "0")} / {String(items.length).padStart(2, "0")}</span>
+            <button onClick={() => step(1)} aria-label="Next photo">›</button>
+            <button ref={closeBtn} onClick={onClose} className="lightbox__close">Close</button>
+          </div>
+        </motion.div>
+      )}
+    </AnimatePresence>
+    </ToBody>
+  );
+}
+
+/** Every photo at once, as a contact sheet. Tapping one opens it in the Lightbox. */
+export function PhotoIndex({
+  items, open, onPick, onClose,
+}: { items: Photo[]; open: boolean; onPick: (i: number) => void; onClose: () => void }) {
+  useEffect(() => {
+    if (!open) return;
+    lockScroll(true);
+    const key = (e: KeyboardEvent) => e.key === "Escape" && onClose();
+    window.addEventListener("keydown", key);
+    return () => { window.removeEventListener("keydown", key); lockScroll(false); };
+  }, [open, onClose]);
+
+  return (
+    <ToBody>
+    <AnimatePresence>
+      {open && (
+        <motion.div
+          className="pindex" role="dialog" aria-modal="true" aria-label="All photos"
+          data-lenis-prevent
+          initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
+        >
+          <header className="pindex__head">
+            <h3 className="display">All {items.length}</h3>
+            <button onClick={onClose} className="lightbox__close">Close</button>
+          </header>
+          <div className="pindex__grid">
+            {items.map((p, i) => (
+              <motion.button
+                key={p.thumb}
+                className="pindex__cell"
+                style={{ backgroundColor: p.color }}
+                onClick={() => onPick(i)}
+                aria-label={`Open photo ${p.n}: ${p.caption}`}
+                initial={{ opacity: 0, scale: 0.9 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ delay: Math.min(i, 40) * 0.012, duration: 0.35 }}
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={p.thumb} alt="" loading="lazy" decoding="async" />
+                <span>{String(p.n).padStart(2, "0")}</span>
+              </motion.button>
+            ))}
+          </div>
+        </motion.div>
+      )}
+    </AnimatePresence>
+    </ToBody>
+  );
+}
+</file>
+
+<file path="components/system/MusicToggle.tsx">
+"use client";
+import { forwardRef, useEffect, useImperativeHandle, useRef, useState } from "react";
+import { songSrc } from "@/content/kira";
+
+export type MusicHandle = { prime: () => void; start: () => void };
+
+/**
+ * Plays Poojan's own recording. Never autoplays: it only starts from
+ * the "Open your universe" tap (a real user gesture) or this button.
+ * If the file doesn't exist yet, the control quietly hides itself.
+ */
+export const MusicToggle = forwardRef<MusicHandle>(function MusicToggle(_, ref) {
+  const audio = useRef<HTMLAudioElement | null>(null);
+  const [available, setAvailable] = useState(false);
+  const [playing, setPlaying] = useState(false);
+
+  useEffect(() => {
+    let alive = true;
+    fetch(songSrc, { method: "HEAD" })
+      .then((r) => {
+        if (!alive || !r.ok) return;
+        const a = new Audio(songSrc);
+        a.loop = true; a.preload = "auto"; a.volume = 0.7;
+        a.addEventListener("play", () => setPlaying(true));
+        a.addEventListener("pause", () => setPlaying(false));
+        audio.current = a;
+        setAvailable(true);
+      })
+      .catch(() => {});
+    return () => { alive = false; audio.current?.pause(); audio.current = null; };
+  }, []);
+
+  useImperativeHandle(ref, () => ({
+    // called inside the press gesture: unlocks the element on iOS without making a sound
+    prime: () => {
+      const a = audio.current;
+      if (!a || !a.paused) return;
+      a.muted = true;
+      a.play().then(() => { a.pause(); a.currentTime = 0; a.muted = false; }).catch(() => { a.muted = false; });
+    },
+    start: () => { const a = audio.current; if (a) { a.muted = false; a.play().catch(() => {}); } },
+  }));
+
+  if (!available) return null;
+  return (
+    <button
+      className={`music${playing ? " playing" : ""}`}
+      onClick={() => (playing ? audio.current?.pause() : audio.current?.play().catch(() => {}))}
+      aria-pressed={playing}
+      aria-label={playing ? "Pause the song" : "Play the song"}
+     
+    >
+      <span className="bars" aria-hidden="true"><i /><i /><i /></span>
+      {playing ? "Pause" : "Play"} my song
+    </button>
+  );
+});
+</file>
+
+<file path="components/system/SmoothScroll.tsx">
+"use client";
+import { useEffect } from "react";
+import Lenis from "lenis";
+import { gsap, ScrollTrigger } from "@/lib/gsap";
+import { setLenis } from "@/lib/scroll";
+
+/** Lenis on desktop wheels; native momentum on touch (best on iOS). */
+export function SmoothScroll() {
+  useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    const lenis = new Lenis({ lerp: 0.085, wheelMultiplier: 0.9, syncTouch: false });
+    setLenis(lenis);
+    lenis.on("scroll", ScrollTrigger.update);
+    const tick = (time: number) => lenis.raf(time * 1000);
+    gsap.ticker.add(tick);
+    gsap.ticker.lagSmoothing(0);
+
+    return () => {
+      gsap.ticker.remove(tick);
+      lenis.destroy();
+      setLenis(null);
+    };
+  }, []);
+  return null;
+}
+</file>
+
+<file path="components/system/SplitText.tsx">
+import { Fragment, type ElementType } from "react";
+
+type Props = {
+  text: string;
+  as?: ElementType;
+  className?: string;
+  /** "chars" wraps each character; "words" wraps each word only. */
+  by?: "chars" | "words";
+  charClassName?: string;
+};
+
+/**
+ * Accessible split text: screen readers get the full string once,
+ * the visual spans are aria-hidden. Words never break mid-word.
+ */
+export function SplitText({ text, as: Tag = "span", className, by = "chars", charClassName = "split-char" }: Props) {
+  const words = text.split(" ");
+  return (
+    <Tag className={className}>
+      <span className="sr-only">{text}</span>
+      {words.map((word, wi) => (
+        <Fragment key={wi}>
+          <span className="split-word" aria-hidden="true">
+            {by === "words"
+              ? word
+              : Array.from(word).map((ch, ci) => (
+                  <span key={ci} className={charClassName}>{ch}</span>
+                ))}
+          </span>
+          {wi < words.length - 1 ? " " : null}
+        </Fragment>
+      ))}
+    </Tag>
+  );
+}
+</file>
+
+<file path="components/system/ThemeDirector.tsx">
+"use client";
+import { useEffect } from "react";
+import { gsap, ScrollTrigger } from "@/lib/gsap";
+
+/** Each chapter declares a mood; the whole page cross-fades into it. */
+export const THEMES = {
+  ivory:  { bg: "#faf9f5", fg: "#141413", muted: "#73726c", line: "rgba(20,20,19,0.12)" },
+  pampas: { bg: "#f0eee6", fg: "#141413", muted: "#6b6a64", line: "rgba(20,20,19,0.12)" },
+  oat:    { bg: "#e8e1d3", fg: "#141413", muted: "#5f5d57", line: "rgba(20,20,19,0.14)" },
+  slate:  { bg: "#1f1e1d", fg: "#f0eee6", muted: "#a3a19a", line: "rgba(240,238,230,0.14)" },
+} as const;
+export type ThemeName = keyof typeof THEMES;
+
+export function ThemeDirector() {
+  useEffect(() => {
+    const root = document.documentElement;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const meta = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
+    const apply = (name: ThemeName) => {
+      const t = THEMES[name];
+      gsap.to(root, {
+        "--bg": t.bg, "--fg": t.fg, "--muted": t.muted, "--line": t.line,
+        duration: reduce ? 0 : 0.9, ease: "power2.inOut", overwrite: "auto",
+      });
+      meta?.setAttribute("content", t.bg);
+    };
+    const triggers = Array.from(document.querySelectorAll<HTMLElement>("[data-theme]")).map((el) =>
+      ScrollTrigger.create({
+        trigger: el, start: "top 50%", end: "bottom 50%",
+        onToggle: (self) => self.isActive && apply(el.dataset.theme as ThemeName),
+      })
+    );
+    return () => triggers.forEach((t) => t.kill());
+  }, []);
+  return null;
+}
+</file>
+
+<file path="components/system/Toast.tsx">
+"use client";
+import { useEffect, useRef, useState } from "react";
+import { AnimatePresence, motion } from "motion/react";
+
+/** Fire from anywhere: whisper("a hidden note") */
+export const whisper = (text: string) =>
+  window.dispatchEvent(new CustomEvent<string>("kira:whisper", { detail: text }));
+
+export function Toast() {
+  const [msg, setMsg] = useState<string | null>(null);
+  const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
+
+  useEffect(() => {
+    const on = (e: Event) => {
+      clearTimeout(timer.current);
+      setMsg((e as CustomEvent<string>).detail);
+      timer.current = setTimeout(() => setMsg(null), 4200);
+    };
+    window.addEventListener("kira:whisper", on);
+    return () => { window.removeEventListener("kira:whisper", on); clearTimeout(timer.current); };
+  }, []);
+
+  return (
+    <div aria-live="polite">
+      <AnimatePresence>
+        {msg && (
+          <motion.div
+            key={msg}
+            className="toast"
+            initial={{ opacity: 0, y: 24, rotate: -3, x: "-50%" }}
+            animate={{ opacity: 1, y: 0, rotate: -1, x: "-50%" }}
+            exit={{ opacity: 0, y: 12, x: "-50%" }}
+            transition={{ type: "spring", damping: 18, stiffness: 220 }}
+            onClick={() => setMsg(null)}
+          >
+            {msg}
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </div>
+  );
+}
+
+/** A tiny ✦ hidden in a chapter. Tapping it reveals a note. */
+export function Secret({ note, style, label = "A hidden note" }: { note: string; style?: React.CSSProperties; label?: string }) {
+  return (
+    <button className="secret" style={style} aria-label={label} onClick={() => whisper(note)}>
+      ✦
+    </button>
+  );
+}
+</file>
+
+<file path="components/train/MarqueeAlongSvgPath.tsx">
+"use client";
+
+/**
+ * MarqueeAlongSvgPath — the template's original photo line ("photo train"):
+ * items travel along an SVG curve, can be dragged, slow down on hover and
+ * speed up with scroll. Refactored from the template's LineCmp:
+ *  • each item is its own component (the original called hooks inside .map())
+ *  • scroll speed reads the real page scroll
+ *  • a short press without movement calls onItemTap(index) (touch-friendly)
+ *  • pauses off-screen / in hidden tabs; static with reduced motion
+ *  • `rotate` chooses whether carriages tilt with the track ("auto") or stay upright
+ *  • `visibleSlots` lets a train be longer than its track (any number of photos,
+ *    one track): extra carriages wait off-screen and roll on in turn
+ */
+import React, { useCallback, useEffect, useMemo, useRef } from "react";
+import {
+  motion, type MotionValue, type SpringOptions,
+  useAnimationFrame, useMotionValue, useScroll, useSpring, useTransform, useVelocity,
+} from "motion/react";
+import { cn } from "@/lib/utils";
+
+const wrap = (min: number, max: number, v: number) => {
+  const r = max - min;
+  return ((((v - min) % r) + r) % r) + min;
+};
+
+type Props = {
+  children: React.ReactNode;
+  className?: string;
+  path: string;
+  viewBox?: string;
+  /** Draw the track itself. */
+  track?: boolean;
+  /** Speed in % of the track per second (negative = reverse). */
+  baseVelocity?: number;
+  slowdownOnHover?: boolean;
+  slowDownFactor?: number;
+  slowDownSpringConfig?: SpringOptions;
+  useScrollVelocity?: boolean;
+  repeat?: number;
+  draggable?: boolean;
+  dragSensitivity?: number;
+  dragVelocityDecay?: number;
+  rotate?: "auto" | "upright";
+  /**
+   * How many carriages sit on the track at once. If there are more items than
+   * this, the train becomes longer than the track: the extra carriages wait
+   * off-screen and roll on one after another, so everything shares ONE track
+   * without shrinking or overlapping.
+   */
+  visibleSlots?: number;
+  onItemTap?: (childIndex: number) => void;
+  paused?: boolean;
+};
+
+export default function MarqueeAlongSvgPath({
+  children, className, path, viewBox = "0 0 100 100", track = true,
+  baseVelocity = 5, slowdownOnHover = true, slowDownFactor = 0.15,
+  slowDownSpringConfig = { damping: 50, stiffness: 300 },
+  useScrollVelocity = true, repeat = 1, draggable = true,
+  dragSensitivity = 0.08, dragVelocityDecay = 0.97, rotate = "upright",
+  visibleSlots, onItemTap, paused = false,
+}: Props) {
+  const container = useRef<HTMLDivElement>(null);
+  const stage = useRef<HTMLDivElement>(null);
+  const baseOffset = useMotionValue(0);
+
+  // scale the fixed-size viewBox stage to the wrapper width (no re-renders)
+  useEffect(() => {
+    const [, , vbW = 100, vbH = 100] = viewBox.split(" ").map(Number);
+    const el = container.current, st = stage.current;
+    if (!el || !st) return;
+    const update = () => {
+      const scale = el.clientWidth / vbW;
+      st.style.width = `${vbW}px`;
+      st.style.height = `${vbH}px`;
+      st.style.transformOrigin = "top left";
+      st.style.transform = `translate(0px, ${(el.clientHeight - vbH * scale) / 2}px) scale(${scale})`;
+    };
+    update();
+    const ro = new ResizeObserver(update);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [viewBox]);
+
+  const items = useMemo(() => {
+    const arr = React.Children.toArray(children);
+    return arr.flatMap((child, childIndex) =>
+      Array.from({ length: repeat }, (_, r) => ({
+        child, childIndex, hidden: r > 0, itemIndex: r * arr.length + childIndex, key: `${childIndex}-${r}`,
+      }))
+    );
+  }, [children, repeat]);
+
+  // Long train: each carriage gets a fixed slot and one lap is longer than the
+  // visible track. Short train: carriages are spread evenly over the track.
+  const longTrain = !!visibleSlots && items.length > visibleSlots;
+  const slot = longTrain ? 100 / visibleSlots! : 100 / items.length;
+  const loop = longTrain ? items.length * slot : 100;
+
+  const { scrollY } = useScroll();
+  const smoothVelocity = useSpring(useVelocity(scrollY), { damping: 50, stiffness: 400 });
+  const velocityFactor = useTransform(smoothVelocity, [0, 1000], [0, 4], { clamp: false });
+
+  const hovered = useRef(false);
+  const dragging = useRef(false);
+  const dragVelocity = useRef(0);
+  const hoverFactor = useMotionValue(1);
+  const smoothHover = useSpring(hoverFactor, slowDownSpringConfig);
+  const visible = useRef(true);
+  const reduced = useRef(false);
+
+  useEffect(() => {
+    reduced.current = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const el = container.current;
+    if (!el) return;
+    const io = new IntersectionObserver(([e]) => { visible.current = e.isIntersecting; }, { rootMargin: "100px" });
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+
+  useAnimationFrame((_, delta) => {
+    if (!visible.current || paused || document.hidden) return;
+    if (dragging.current && draggable) {
+      baseOffset.set(baseOffset.get() + dragVelocity.current);
+      dragVelocity.current *= 0.9;
+      return;
+    }
+    hoverFactor.set(hovered.current && slowdownOnHover ? slowDownFactor : 1);
+    let moveBy = reduced.current ? 0 : baseVelocity * (delta / 1000) * smoothHover.get();
+    if (useScrollVelocity && !reduced.current) moveBy += moveBy * Math.abs(velocityFactor.get());
+    if (draggable) {
+      moveBy += dragVelocity.current;
+      dragVelocity.current = Math.abs(dragVelocity.current) > 0.01 ? dragVelocity.current * dragVelocityDecay : 0;
+    }
+    baseOffset.set(baseOffset.get() + moveBy);
+  });
+
+  const last = useRef({ x: 0, y: 0 });
+  const travelled = useRef(0);
+  const onDown = (e: React.PointerEvent) => {
+    travelled.current = 0;
+    last.current = { x: e.clientX, y: e.clientY };
+    if (!draggable) return;
+    if (e.pointerType !== "touch") (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
+    dragging.current = true;
+    dragVelocity.current = 0;
+  };
+  const onMove = (e: React.PointerEvent) => {
+    const dx = e.clientX - last.current.x, dy = e.clientY - last.current.y;
+    travelled.current += Math.hypot(dx, dy);
+    last.current = { x: e.clientX, y: e.clientY };
+    if (!draggable || !dragging.current) return;
+    if (e.pointerType === "touch" && Math.abs(dy) > Math.abs(dx)) return; // let vertical swipes scroll
+    dragVelocity.current = dx * dragSensitivity;
+  };
+  const onUp = useCallback((e: React.PointerEvent) => {
+    dragging.current = false;
+    const t = e.currentTarget as HTMLElement;
+    if (t.hasPointerCapture?.(e.pointerId)) t.releasePointerCapture(e.pointerId);
+    if (travelled.current < 8 && onItemTap) {
+      const hit = document.elementFromPoint(e.clientX, e.clientY)?.closest<HTMLElement>("[data-train-index]");
+      if (hit) onItemTap(Number(hit.dataset.trainIndex));
+    }
+  }, [onItemTap]);
+
+  return (
+    <div
+      ref={container}
+      onPointerDown={onDown}
+      onPointerMove={onMove}
+      onPointerUp={onUp}
+      onPointerCancel={() => { dragging.current = false; }}
+      className={cn("relative", draggable && "cursor-grab active:cursor-grabbing", className)}
+      style={{ touchAction: "pan-y" }}
+    >
+      <div ref={stage} className="relative" style={{ contain: "layout style" }}>
+        <svg viewBox={viewBox} className="absolute inset-0 h-full w-full overflow-visible" aria-hidden="true">
+          {track && <path d={path} fill="none" className="train__track" pathLength={1} />}
+        </svg>
+        {items.map((it) => (
+          <Carriage
+            key={it.key}
+            baseOffset={baseOffset}
+            position={it.itemIndex * slot}
+            loop={loop}
+            path={path}
+            rotate={rotate}
+            hidden={it.hidden}
+            childIndex={it.childIndex}
+            onHover={(h) => (hovered.current = h)}
+          >
+            {it.child}
+          </Carriage>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function Carriage({
+  children, baseOffset, position, loop, path, rotate, hidden, childIndex, onHover,
+}: {
+  children: React.ReactNode;
+  baseOffset: MotionValue<number>;
+  position: number;
+  /** length of one lap in % of the track (100 = the whole train fits on the track) */
+  loop: number;
+  path: string;
+  rotate: "auto" | "upright";
+  hidden: boolean;
+  childIndex: number;
+  onHover: (h: boolean) => void;
+}) {
+  const distance = useTransform(baseOffset, (v) => wrap(0, loop, v + position));
+  const offsetDistance = useTransform(distance, (d) => `${Math.min(d, 100)}%`);
+  // carriages further along the track sit on top, like the original
+  const zIndex = useTransform(distance, (d) => 1 + Math.floor(Math.min(d, 100) / 10));
+  // past the end of the visible track = waiting off-screen; fade at both ends
+  const opacity = useTransform(distance, (d) => (loop <= 100 ? 1 : d > 100 ? 0 : Math.min(1, d / 2, (100 - d) / 2)));
+  const visibility = useTransform(distance, (d) => (d > 100 ? "hidden" : "visible"));
+  return (
+    <motion.div
+      className="absolute left-0 top-0"
+      data-train-index={childIndex}
+      style={{
+        offsetPath: `path('${path}')`,
+        offsetDistance,
+        offsetRotate: rotate === "auto" ? "auto" : "0deg",
+        zIndex,
+        opacity,
+        visibility,
+        willChange: "offset-distance",
+      }}
+      aria-hidden={hidden || undefined}
+      onMouseEnter={() => onHover(true)}
+      onMouseLeave={() => onHover(false)}
+    >
+      {children}
+    </motion.div>
+  );
+}
+</file>
+
+<file path="components/Experience.tsx">
+"use client";
+import { useCallback, useEffect, useRef } from "react";
+import { ScrollTrigger } from "@/lib/gsap";
+import { Gate } from "@/components/system/Gate";
+import { SmoothScroll } from "@/components/system/SmoothScroll";
+import { ThemeDirector } from "@/components/system/ThemeDirector";
+import { ChapterNav } from "@/components/system/ChapterNav";
+import { MusicToggle, type MusicHandle } from "@/components/system/MusicToggle";
+import { Toast } from "@/components/system/Toast";
+import { ChOpening } from "@/components/chapters/ChOpening";
+import { ChTrain } from "@/components/chapters/ChTrain";
+import { ChPhotos } from "@/components/chapters/ChPhotos";
+import { ChFavourites } from "@/components/chapters/ChFavourites";
+import { ChStory } from "@/components/chapters/ChStory";
+import { ChEconomics } from "@/components/chapters/ChEconomics";
+import { ChLittleThings } from "@/components/chapters/ChLittleThings";
+import { ChLetter } from "@/components/chapters/ChLetter";
+import { ChEnding } from "@/components/chapters/ChEnding";
+
+/**
+ * Re-measure every trigger once fonts and the gate are done, and whenever
+ * the story changes height (the audit report opening, kaju katli notes
+ * piling up) so every pinned chapter below stays perfectly in sync.
+ */
+function RefreshOnReady() {
+  useEffect(() => {
+    const refresh = () => { ScrollTrigger.sort(); ScrollTrigger.refresh(); };
+    document.fonts?.ready.then(refresh);
+    window.addEventListener("kira:open", refresh);
+    window.addEventListener("load", refresh);
+
+    // Watch the un-pinned content blocks (pins change spacer heights themselves,
+    // so observing them would loop).
+    let t: ReturnType<typeof setTimeout>;
+    const heights = new Map<Element, number>();
+    const ro = new ResizeObserver((entries) => {
+      let changed = false;
+      for (const e of entries) {
+        const h = Math.round(e.contentRect.height);
+        if (heights.has(e.target) && heights.get(e.target) !== h) changed = true;
+        heights.set(e.target, h);
+      }
+      if (changed) { clearTimeout(t); t = setTimeout(refresh, 150); }
+    });
+    document.querySelectorAll(".ec__grid, .lt__grid, .ph__wall").forEach((el) => ro.observe(el));
+
+    return () => {
+      clearTimeout(t); ro.disconnect();
+      window.removeEventListener("kira:open", refresh);
+      window.removeEventListener("load", refresh);
+    };
+  }, []);
+  return null;
+}
+
+export default function Experience() {
+  const music = useRef<MusicHandle>(null);
+  const onBegin = useCallback(() => music.current?.start(), []);
+
+  return (
+    <>
+      <Gate onBegin={onBegin}>
+        <SmoothScroll />
+        <main className="story">
+          <ChOpening />
+          <ChTrain />
+          <ChPhotos />
+          <ChFavourites />
+          <ChStory />
+          <ChEconomics />
+          <ChLittleThings />
+          <ChLetter />
+          <ChEnding />
+        </main>
+        <ThemeDirector />
+        <ChapterNav />
+        <RefreshOnReady />
+      </Gate>
+      <MusicToggle ref={music} />
+      <Toast />
+    </>
+  );
+}
+</file>
+
+<file path="content/kira.ts">
+import manifest from "./photos.generated.json";
+import trainManifest from "./train.generated.json";
+/**
+ * ─────────────────────────────────────────────────────────────────────────
+ *  EVERYTHING PERSONAL LIVES IN THIS FILE.
+ *
+ *  Search for "TODO(Poojan)" — every line marked with it is a placeholder or
+ *  a draft written for you to replace with your own words, photos or dates.
+ *  Nothing else in the codebase needs editing to personalise the site.
+ * ─────────────────────────────────────────────────────────────────────────
+ */
+
+export const her = {
+  name: "Kira",
+  /** Tapping her name in the opening cycles through these (hidden easter egg). */
+  nicknames: ["Kiru", "Kajukatli", "MINE", "Mommy"],
+  /** 3 December 2004 → she turns 22 on 3 Dec 2026. */
+  birthday: "2004-12-03",
+  turning: 22,
+};
+
+/** Your name here is used everywhere: economics, letter signature, credits. */
+export const me = {
+  name: "Pinu",
+  city: "Palanpur",
+};
+
+export const herCity = "Vapi";
+
+/** The site stays locked behind a countdown until this moment (IST). */
+export const unlockAt = "2026-12-03T00:00:00+05:30";
+
+/**
+ * Your own recording of "Happy Birthday".
+ * Drop the file at /public/audio/birthday-song.mp3. If the file is missing,
+ * the music button simply hides itself.
+ */
+export const songSrc = "/audio/birthday-song.mp3"; // TODO(Poojan): add your recording
+
+/* ── Photos ────────────────────────────────────────────────────────────────
+ * You never list photos by hand. Put Kira's photos into the /photos folder
+ * at the project root (next to package.json) and run `npm run dev`
+ * (it prepares them automatically).
+ *
+ * A photo's number is its file name: photos/07.jpg is photo 7,
+ * photos/41.jpeg is photo 41. Use these numbers below (exhibits, memories,
+ * captions). Never put files into public/photos yourself.
+ */
+export type Photo = {
+  /** the photo's number = its file name in /photos (07.jpg → 7) */
+  n: number;
+  thumb: string;
+  md: string;
+  full: string;
+  w: number;
+  h: number;
+  color: string;
+  caption: string;
+};
+
+/**
+ * Optional captions by photo number (shown when a photo is opened full screen).
+ * Anything not listed gets a caption from `defaultCaptions` below, in rotation.
+ * TODO(Poojan): e.g. { 1: "first selfie", 41: "that Vapi evening" }
+ */
+const captions: Record<number, string> = {
+  1: "My favourite kind of morning sunshine",
+  2: "In aankhon mein kho jaana bhi sukoon hai",
+  3: "Mari nani vandro, always adorable",
+  4: "A little poetry in human form",
+  5: "Itni simplicity mein itni khoobsurti!",
+  6: "Tari same toh Navratri na rang pan fika pade",
+  7: "Even your unposed moments are my favourites",
+  8: "Yeh halki si smile uff meri jaan!",
+  9: "Be cuties ek j frame ma",
+  10: "Messy hair a smile worth a lifetime",
+  11: "90s ki heroine mere dil ki queen",
+  12: "Suraj dada pan tara fan chhe",
+  13: "Some eyes deserve entire novels",
+  14: "Nazar na lage meri favourite ladki ko",
+  15: "Nanpan thi j attitude vah madam! 😂",
+  16: "That little bindi my biggest weakness",
+  17: "Khoobsurti ki bhi koi hadd hoti hai madam!",
+  18: "Tari aa smile mate kai pan karu",
+  19: "A thousand lights but you're my brightest",
+  20: "Saree mein tum aur tum mein meri duniya",
+  21: "Tari smile etle mara divas nu best notification ❤️",
+  41: "cartoon banne ka talent free mein",
+};
+
+
+const defaultCaptions = [
+  "cutie", "baddie", "pretty", "my love", "sunshine", "beautiful", "my girl",
+  "queen", "angel", "sweetheart", "stunner", "darling", "mine", "kiru",
+];
+
+export const photos: Photo[] = manifest.map((m, i) => ({
+  n: Number(m.id) || i + 1,
+  thumb: m.thumb,
+  md: m.md,
+  full: m.full,
+  w: m.w,
+  h: m.h,
+  color: m.color,
+  caption: captions[Number(m.id) || i + 1] ?? defaultCaptions[i % defaultCaptions.length],
+}));
+
+/** Photo by its number (= its file name: photo(41) is photos/41.jpeg). */
+export const photo = (n: number): Photo =>
+  photos.find((p) => p.n === n) ?? photos[(n - 1 + photos.length) % photos.length];
+
+/**
+ * The photo train.
+ *
+ * Normally it uses its own photos, built from any folder on your computer by
+ *   python scripts/train_photos.py "/path/to/folder"
+ * (every unique photo in that folder and its sub-folders, cropped square with
+ * the face centred). See README → "Photo train from a folder".
+ *
+ * Until you run that script, the train borrows `trainCarriages` photos,
+ * picked evenly from the main /photos folder.
+ */
+export const trainCarriages = 22;
+
+const trainCaptions: Record<string, string> = {
+  1: "The sun was shining but clearly it had competition",  // 2026-11-29  1.jpeg
+  2: "Even a teddy bear couldn't resist asking my cutie for a dance 🧸❤️",  // 2026-11-29  2.jpeg
+  3: "That tiny bindi that subtle smile and there goes my ability to think straight ❤️",  // 2026-11-29  3.jpeg
+  4: "Aakhi duniya green flag shodhe chhe ane mari toh green forest mali gyu 💚",  // 2026-11-29  4.jpeg
+  5: "Laal rang toh bahanu chhe dil churavvani aadat toh pehlethi j chhe hein ne?",  // 2026-11-29  6.jpeg
+  6: "Itna attitude? Madam aap pe achha lagta hein",  // 2026-11-29  8.jpeg
+  7: "Phool toh ghana joya pan maru favourite phool toh aa j chhe 🌸",  // 2026-11-29  9.jpeg
+  8: "Baarish se toh bach jaogi mere pyaar se kaise bachogi?",  // 2026-11-29  10.jpeg
+  9: "Bhagwan pase su maangu jyare emni best blessing mari pase chhe? 🧿",  // 2026-11-29  11.jpeg
+  10: "you fix your hair and I mess up my heartbeat",  // 2026-11-29  12.jpeg
+  11: "The ocean is deep but have you measured my love for you? 🌊",  // 2026-11-29  13.jpeg
+  12: "My strawberry-flavoured headache with unlimited sweetness 🍓",  // 2026-11-29  14.jpeg
+  13: "Aa aankho ma khovai javanu pan ek alag j sukoon chhe",  // 2026-11-29  19.jpeg
+  14: "Just a casual selfie for her a 15-minute staring session for me",  // 2026-11-29  20.jpeg
+  15: "Meri favourite team Barcelona par meri favourite teammate tum",  // 2026-11-29  21.jpeg
+  16: "Chashma pehru ke na pehru maru future toh tari sathe j dekhay chhe",  // 2026-11-29  22.jpeg
+  17: "Who needs caffeine when my girlfriend already makes my heart race?",  // 2026-11-29  23.jpeg
+  18: "Makeup skills under review cuteness already certified 😂",  // 2026-11-29  24.jpeg
+  19: "Cake par candles eni pan wish mari aavi j rite hamesha mari sathe rahe",  // 2026-11-29  25.jpeg
+  20: "Raat toh badha mate hati pan chand khali mara mate utaryo hato 🌙",  // 2026-11-29  28.jpeg
+  21: "Nazar tumhari kahin aur aur meri duniya tum par atki hui hai",  // 2026-11-29  29.jpeg
+  22: "Aam sharmaya na kar mane fari fari prem thai jay chhe ❤️",  // 2026-11-29  30.jpeg
+  23: "If happiness had a sound it would be your laughter",  // 2026-11-29  31.jpeg
+  24: "Zulfein sambhal rahi hai madam aur yahan mera dil out of control hai",  // 2026-11-29  34.jpeg
+  25: "My favourite view without any sightseeing expenses",  // 2026-11-29  35.jpeg
+  26: "Strawberry toh seasonal hai meri cutie saal bhar sweet hai 🍓",  // 2026-11-29  36.jpeg
+  27: "If comfort were a person it would look exactly like you",  // 2026-11-29  37.jpeg
+  28: "Chehro chupavathi sundarta ochhi nathi thai jati madam",  // 2026-11-29  38.jpeg
+  29: "Even the wind is flirting with you now? Competition is getting serious",  // 2026-11-29  39.jpeg
+  30: "Saadgi pan tane joine vicharti hase ke aatli sundar kevi rite?",  // 2026-11-29  40.jpeg
+  31: "permanent owner of my heart",  // 2026-11-29  41.jpeg
+  32: "Corporate look, strawberry software, cuteness unlimited",  // 2026-11-29  42.jpeg
+  33: "Mask protects against viruses but what protects me from falling for those eyes?",  // 2026-11-29  43.jpeg
+  34: "Aa chashma pachhal be aankho nathi mari aakhi duniya chhe",  // 2026-11-29  44.jpeg
+  35: "No fancy background no dramatic pose just my favourite human",  // 2026-11-29  45.jpeg
+  36: "Aa mo kari ne badhu manavi levani kala koi tari pase thi shikhe",  // 2026-11-29  46.jpeg
+  37: "Little did this tiny drama queen know she'd grow up to rule my heart",  // 2026-11-29  47.jpeg
+  38: "Kaan pachhal phool chhe ke phool ni baju ma biju phool chhe? 🌼",  // 2026-11-29  48.jpeg
+  39: "Mari personal sunshine with occasional thunderstorms and unlimited nakhra",  // 2026-11-29  49.jpeg
+  40: "Hello Kitty toh bahanu chhe asli cartoon toh mari girlfriend chhe ❤️",  // 2026-11-29  50.jpeg
+  41: "My favourite little panda 🐼",  // 2026-11-29  51.jpeg
+  42: "Your candid smile owns my heart",  // 2026-11-29  52.jpeg
+  43: "Even the night envies your glow",  // 2026-11-29  53.jpeg
+  44: "Beautiful without even trying",  // 2026-11-29  54.jpeg
+  45: "My personal dose of sunshine",  // 2026-11-29  55.jpeg
+  46: "Cuteness beyond the colour palette",  // 2026-11-29  56.jpeg
+  47: "A flower admiring another flower",  // 2026-11-29  57.jpeg
+  48: "Monochrome yet full of magic",  // 2026-11-29  58.jpeg
+  49: "Unlimited drama unlimited love",  // 2026-11-29  59.jpeg
+  50: "Even fairy lights seem ordinary beside you",  // 2026-11-29  60.jpeg
+  51: "Elegance has never looked this adorable",  // 2026-11-29  61.jpeg
+  52: "Sunshine wrapped in human form",  // 2026-11-29  62.jpeg
+  53: "My favourite definition of peace",  // 2026-11-29  63.jpeg
+  54: "Quiet moments endless admiration",  // 2026-11-29  64.jpeg
+};
+
+type TrainEntry = { n: number; thumb: string; full: string; w: number; h: number; color: string; taken?: string };
+const trainEntries = trainManifest as TrainEntry[];
+
+export const trainPhotos: Photo[] = trainEntries.length
+  ? trainEntries.map((m, i) => ({
+      n: i + 1,
+      thumb: m.thumb,
+      md: m.full,
+      full: m.full,
+      w: m.w,
+      h: m.h,
+      color: m.color,
+      caption: defaultCaptions[i % defaultCaptions.length],
+    }))
+  : Array.from({ length: Math.min(trainCarriages, photos.length) }, (_, i) =>
+      photos[Math.floor((i * photos.length) / Math.min(trainCarriages, photos.length))]
+    );
+
+/** Five favourites — written like gallery wall labels. */
+export type Exhibit = {
+  /** photo number = file name in /photos (19 → photos/19.jpg) */
+  photo: number;
+  title: string;
+  medium: string;
+  note: string;
+};
+
+export const exhibits: Exhibit[] = [
+  // TODO(Poojan): rewrite title / medium / note so each one is about that exact picture.
+  {
+    photo: 19,
+    title: "A girl beneath a thousand stars",
+    medium: "Fairy lights pink hues, effortless charm",
+    note: "A thousand lights above her, yet my eyes chose only one",
+  },
+  {
+    photo: 9,
+    title: "Beauty and the beast bestie edition",
+    medium: "Mirror selfie peace signs shared brain cell",
+    note: "Finally someone who matches your level of madness",
+  },
+  {
+    photo: 6,
+    title: "A little piece of heaven in human form",
+    medium: "Vibrant embroidery silver bangles desi elegance",
+    note: "Garba toh bahanu che tane jovu e asli festival che",
+  },
+  {
+    photo: 12,
+    title: "The sun's favourite girl",
+    medium: "Golden rays mirror reflection effortless glow",
+    note: "Suraj bhi sochta hoga itna glow toh mera bhi nahi hai",
+  },
+  {
+    photo: 13,
+    title: "A timeless kind of beautiful",
+    medium: "Monochrome expressive eyes, quiet elegance",
+    note: "Even without colours you colour my entire world",
+  },
+];
+
+/** How we got here — only facts you've told me; fill the rest. */
+export type Memory = {
+  when: string;
+  title: string;
+  body: string;
+  /** optional photo number = file name in /photos */
+  photo?: number;
+};
+
+export const memories: Memory[] = [
+  {
+    when: "School", // TODO(Poojan): add the year / class
+    title: "The new boy",
+    body: "I changed schools of everything that came with that you are the only part that mattered now",
+  },
+  {
+    when: "The quiet years",
+    title: "Lost touch",
+    body: "Life pulled us in different directions for a while even the universe needs an intermission for the greatest love story of all time",
+  },
+  {
+    when: "Online", // TODO(Poojan): when did you reconnect?
+    title: "Found you again",
+    body: "One message and it was like no time had passed some people are written into your story in permanent ink just like you written in my luck",
+  },
+  {
+    when: "15 March",
+    title: "Officially us",
+    body: "The day the most important ledger of my life opened its first entry",
+  },
+  {
+    when: "Palanpur",
+    title: "First time in person",
+    body: "You came to my city and for once Palanpur felt like the centre of the world",
+    // photo: 21, // TODO(Poojan): number of a photo from Palanpur (remove the // to turn it on)
+  },
+  {
+    when: "Vapi",
+    title: "Second time your city",
+    body: "Two meetings in person every one of them replayed more times than any film I own",
+    // photo: 34, // TODO(Poojan): number of a photo from Vapi (remove the // to turn it on)
+  },
+  {
+    when: "3 December",
+    title: "Today",
+    body: "Twenty two years of you existing the best thing that ever happened to this planet and to me",
+  },
+];
+
+/** The economics of loving you — accounting jokes. Roasts are deliberately gentle. */
+export const ledger = {
+  assets: [
+    { label: "Her smile (unaudited, priceless)", value: Infinity },
+    { label: "Goodnight texts, accumulated", value: Infinity },
+    { label: "Inside jokes, non transferable", value: Infinity },
+    { label: "Patience with my bad singing", value: Infinity },
+  ],
+  liabilities: [
+    { label: "Lifetime commitment (a loving liability)", value: Infinity },
+    { label: "Every “five more minutes” call", value: Infinity },
+    { label: "Kajukatli owed on every visit", value: Infinity },
+  ],
+  pnl: [
+    { label: "Revenue from her laugh", amount: 1_000_000 },
+    { label: "Income from random “I miss you”s", amount: 750_000 },
+    { label: "Cost of distance (Palanpur ↔ Vapi)", amount: -40_000 },
+    { label: "Expenses: overthinking (mine)", amount: -12_000 },
+  ],
+  /** Revealed when she presses "Request the opinion". */
+  audit: [
+    "In our opinion this relationship presents a true and fair view of two people who chose each other in all material respects across every kilometre between Palanpur and Vapi",
+    "No material misstatements were found one immaterial one: every time I said “last vc, please 5 min”", // TODO(Poojan): swap for a real inside joke
+  ],
+  /** Gentle roasts. TODO(Poojan): edit to your actual inside jokes. */
+  footnotes: [
+    "Note 1. Management (me) acknowledges that your study schedule takes precedence over all other agenda items including me.",
+    "Note 2. Debits and credits were checked twice you would have checked three times",
+    "Note 3. No provision has been made for future arguments as they are expected to be won by you",
+  ],
+};
+
+/** Little things — each card hides one. */
+export const littleThings: string[] = [
+  "That you're Kira to the world and Kajukatli to me",
+  "That you're becoming a successfull and a very kind hearted personality",
+  "That a few hundred kilometres between us has never once felt like distance",
+  "That even after years apart you came back like you'd only stepped out for a minute",
+  // TODO(Poojan): replace the four below with real little things only you know.
+  "The way your voice changes when you're about to laugh",
+  "How you remember the small things I forget I said",
+  "That you make ordinary days feel like they were special",
+  "That you're the first person I want to tell everything to",
+];
+
+/**
+ * The letter.
+ * TODO(Poojan): this is a DRAFT built only from things you've told me.
+ * Rewrite it in your own voice — it should sound exactly like you.
+ */
+export const letter = {
+  greeting: "My World Kira,",
+  paragraphs: [
+    "I've been trying to write this for days and every version ends up too small for what I actually feel",
+    "We met when I was just the new boy at school then life gave us years of silence and somehow one day it gave you back to me I don't take that lightly some people get one chance at their favourite person I got two",
+    "You live in Vapi I live in Palanpur and we've only been in the same city twice but you are in every single one of my days anyway: in the first message I send, in the last one I read in every small thing that makes me think “I have to tell her this”",
+    "I'm so proud of you of how hard you work for your carrier of how kind you stay while doing it of the person you are when nobody's watching",
+    "So today on your 22nd birthday I just want you to know you are loved completely and I understand you and I love THE KIRA personality THE KRISHI personality this whole little universe was made for you because you made mine",
+  ],
+  signOff: "Forever yours,",
+  signature: me.name,
+};
+
+/** The end credits. */
+export const credits = [
+  { role: "Starring", name: her.name },
+  { role: "Written & directed by", name: me.name },
+  { role: "Filmed on location in", name: `${me.city} & ${herCity}` },
+  { role: "Colour grading", name: "Our yellow" }, // the site itself is ivory + clay now; keep this as a nod to your colour, or change it
+  { role: "Special thanks", name: "The school that made me the new boy" },
+];
+
+export const finalLine =
+  "If I could choose my favourite person in every lifetime I would still look for you.";
+
+/** Revealed only after she blows out all the candles. TODO(Poojan): make it yours. */
+export const secretWish =
+  "Your wish is already on its way mine came true the day you texted back I love youuuu Kira";
+</file>
+
+<file path="content/photos.generated.json">
+[
+  {
+    "id": "01",
+    "file": "01.jpg",
+    "key": "01.jpg:84188:1796142200087:0.159,0.462",
+    "thumb": "/photos/thumb/01.webp",
+    "md": "/photos/md/01.webp",
+    "full": "/photos/full/01.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#282828",
+    "fx": 0.159,
+    "fy": 0.462
+  },
+  {
+    "id": "02",
+    "file": "02.jpg",
+    "key": "02.jpg:280478:1796142200110:0.579,0.687",
+    "thumb": "/photos/thumb/02.webp",
+    "md": "/photos/md/02.webp",
+    "full": "/photos/full/02.webp",
+    "w": 1080,
+    "h": 1475,
+    "color": "#887868",
+    "fx": 0.579,
+    "fy": 0.687
+  },
+  {
+    "id": "03",
+    "file": "03.jpg",
+    "key": "03.jpg:1168706:1796142200260:0.518,0.362",
+    "thumb": "/photos/thumb/03.webp",
+    "md": "/photos/md/03.webp",
+    "full": "/photos/full/03.webp",
+    "w": 1200,
+    "h": 1600,
+    "color": "#584848",
+    "fx": 0.518,
+    "fy": 0.362
+  },
+  {
+    "id": "04",
+    "file": "04.jpg",
+    "key": "04.jpg:1323328:1796142200383:0.634,0.668",
+    "thumb": "/photos/thumb/04.webp",
+    "md": "/photos/md/04.webp",
+    "full": "/photos/full/04.webp",
+    "w": 901,
+    "h": 1600,
+    "color": "#687878",
+    "fx": 0.634,
+    "fy": 0.668
+  },
+  {
+    "id": "05",
+    "file": "05.jpg",
+    "key": "05.jpg:796245:1796142200487:0.449,0.329",
+    "thumb": "/photos/thumb/05.webp",
+    "md": "/photos/md/05.webp",
+    "full": "/photos/full/05.webp",
+    "w": 901,
+    "h": 1600,
+    "color": "#989898",
+    "fx": 0.449,
+    "fy": 0.329
+  },
+  {
+    "id": "06",
+    "file": "06.jpg",
+    "key": "06.jpg:263699:1796142200503:0.423,0.357",
+    "thumb": "/photos/thumb/06.webp",
+    "md": "/photos/md/06.webp",
+    "full": "/photos/full/06.webp",
+    "w": 1080,
+    "h": 1440,
+    "color": "#e8c838",
+    "fx": 0.423,
+    "fy": 0.357
+  },
+  {
+    "id": "07",
+    "file": "07.jpg",
+    "key": "07.jpg:162105:1796142200520:0.393,0.396",
+    "thumb": "/photos/thumb/07.webp",
+    "md": "/photos/md/07.webp",
+    "full": "/photos/full/07.webp",
+    "w": 900,
+    "h": 1600,
+    "color": "#a8a898",
+    "fx": 0.393,
+    "fy": 0.396
+  },
+  {
+    "id": "08",
+    "file": "08.jpg",
+    "key": "08.jpg:289966:1796142200542:0.483,0.416",
+    "thumb": "/photos/thumb/08.webp",
+    "md": "/photos/md/08.webp",
+    "full": "/photos/full/08.webp",
+    "w": 986,
+    "h": 1600,
+    "color": "#180808",
+    "fx": 0.483,
+    "fy": 0.416
+  },
+  {
+    "id": "09",
+    "file": "09.jpg",
+    "key": "09.jpg:180681:1796142200558:0.492,0.303",
+    "thumb": "/photos/thumb/09.webp",
+    "md": "/photos/md/09.webp",
+    "full": "/photos/full/09.webp",
+    "w": 900,
+    "h": 1600,
+    "color": "#a88878",
+    "fx": 0.492,
+    "fy": 0.303
+  },
+  {
+    "id": "10",
+    "file": "10.jpg",
+    "key": "10.jpg:194632:1796142200577:0.747,0.365",
+    "thumb": "/photos/thumb/10.webp",
+    "md": "/photos/md/10.webp",
+    "full": "/photos/full/10.webp",
+    "w": 916,
+    "h": 1600,
+    "color": "#a8b8c8",
+    "fx": 0.747,
+    "fy": 0.365
+  },
+  {
+    "id": "11",
+    "file": "11.jpg",
+    "key": "11.jpg:286262:1796142200594:0.539,0.268",
+    "thumb": "/photos/thumb/11.webp",
+    "md": "/photos/md/11.webp",
+    "full": "/photos/full/11.webp",
+    "w": 1024,
+    "h": 1536,
+    "color": "#483838",
+    "fx": 0.539,
+    "fy": 0.268
+  },
+  {
+    "id": "12",
+    "file": "12.jpg",
+    "key": "12.jpg:94768:1796142200606:0.439,0.329",
+    "thumb": "/photos/thumb/12.webp",
+    "md": "/photos/md/12.webp",
+    "full": "/photos/full/12.webp",
+    "w": 900,
+    "h": 1600,
+    "color": "#c87848",
+    "fx": 0.439,
+    "fy": 0.329
+  },
+  {
+    "id": "13",
+    "file": "13.jpg",
+    "key": "13.jpg:45485:1796142200612:0.474,0.503",
+    "thumb": "/photos/thumb/13.webp",
+    "md": "/photos/md/13.webp",
+    "full": "/photos/full/13.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#080808",
+    "fx": 0.474,
+    "fy": 0.503
+  },
+  {
+    "id": "14",
+    "file": "14.jpg",
+    "key": "14.jpg:171468:1796142200624:0.413,0.302",
+    "thumb": "/photos/thumb/14.webp",
+    "md": "/photos/md/14.webp",
+    "full": "/photos/full/14.webp",
+    "w": 901,
+    "h": 1600,
+    "color": "#e8a888",
+    "fx": 0.413,
+    "fy": 0.302
+  },
+  {
+    "id": "15",
+    "file": "15.jpg",
+    "key": "15.jpg:232343:1796142200636:0.757,0.575",
+    "thumb": "/photos/thumb/15.webp",
+    "md": "/photos/md/15.webp",
+    "full": "/photos/full/15.webp",
+    "w": 1296,
+    "h": 972,
+    "color": "#f8f8f8",
+    "fx": 0.757,
+    "fy": 0.575
+  },
+  {
+    "id": "16",
+    "file": "16.jpg",
+    "key": "16.jpg:242756:1796142200652:0.516,0.503",
+    "thumb": "/photos/thumb/16.webp",
+    "md": "/photos/md/16.webp",
+    "full": "/photos/full/16.webp",
+    "w": 900,
+    "h": 1600,
+    "color": "#685858",
+    "fx": 0.516,
+    "fy": 0.503
+  },
+  {
+    "id": "17",
+    "file": "17.jpg",
+    "key": "17.jpg:175278:1796142200664:0.55,0.487",
+    "thumb": "/photos/thumb/17.webp",
+    "md": "/photos/md/17.webp",
+    "full": "/photos/full/17.webp",
+    "w": 900,
+    "h": 1600,
+    "color": "#281818",
+    "fx": 0.55,
+    "fy": 0.487
+  },
+  {
+    "id": "18",
+    "file": "18.jpg",
+    "key": "18.jpg:82840:1796142200671:0.498,0.542",
+    "thumb": "/photos/thumb/18.webp",
+    "md": "/photos/md/18.webp",
+    "full": "/photos/full/18.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#887878",
+    "fx": 0.498,
+    "fy": 0.542
+  },
+  {
+    "id": "19",
+    "file": "19.jpg",
+    "key": "19.jpg:743686:1796142200764:0.52,0.477",
+    "thumb": "/photos/thumb/19.webp",
+    "md": "/photos/md/19.webp",
+    "full": "/photos/full/19.webp",
+    "w": 901,
+    "h": 1600,
+    "color": "#888888",
+    "fx": 0.52,
+    "fy": 0.477
+  },
+  {
+    "id": "20",
+    "file": "20.jpg",
+    "key": "20.jpg:70034:1796142200771:0.639,0.327",
+    "thumb": "/photos/thumb/20.webp",
+    "md": "/photos/md/20.webp",
+    "full": "/photos/full/20.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#787878",
+    "fx": 0.639,
+    "fy": 0.327
+  },
+  {
+    "id": "21",
+    "file": "21.jpg",
+    "key": "21.jpg:136962:1796142200779:0.602,0.517",
+    "thumb": "/photos/thumb/21.webp",
+    "md": "/photos/md/21.webp",
+    "full": "/photos/full/21.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#786858",
+    "fx": 0.602,
+    "fy": 0.517
+  },
+  {
+    "id": "22",
+    "file": "22.jpeg",
+    "key": "22.jpeg:84760:1796143627283:0.5,0.5",
+    "thumb": "/photos/thumb/22.webp",
+    "md": "/photos/md/22.webp",
+    "full": "/photos/full/22.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#a8a8a8",
+    "fx": 0.5,
+    "fy": 0.5
+  }
+]
+</file>
+
+<file path="content/train.generated.json">
+[
+  {
+    "n": 1,
+    "thumb": "/photos/train/thumb/001.webp",
+    "full": "/photos/train/full/001.webp",
+    "w": 622,
+    "h": 1280,
+    "color": "#533d37",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "1.jpeg"
+  },
+  {
+    "n": 2,
+    "thumb": "/photos/train/thumb/002.webp",
+    "full": "/photos/train/full/002.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#967146",
+    "taken": "2026-11-29",
+    "faces": 2,
+    "source": "2.jpeg"
+  },
+  {
+    "n": 3,
+    "thumb": "/photos/train/thumb/003.webp",
+    "full": "/photos/train/full/003.webp",
+    "w": 959,
+    "h": 1280,
+    "color": "#a5a3a4",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "3.jpeg"
+  },
+  {
+    "n": 4,
+    "thumb": "/photos/train/thumb/004.webp",
+    "full": "/photos/train/full/004.webp",
+    "w": 959,
+    "h": 1280,
+    "color": "#727f60",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "4.jpeg"
+  },
+  {
+    "n": 5,
+    "thumb": "/photos/train/thumb/005.webp",
+    "full": "/photos/train/full/005.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#825a4c",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "6.jpeg"
+  },
+  {
+    "n": 6,
+    "thumb": "/photos/train/thumb/006.webp",
+    "full": "/photos/train/full/006.webp",
+    "w": 480,
+    "h": 854,
+    "color": "#725752",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "8.jpeg"
+  },
+  {
+    "n": 7,
+    "thumb": "/photos/train/thumb/007.webp",
+    "full": "/photos/train/full/007.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#96998d",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "9.jpeg"
+  },
+  {
+    "n": 8,
+    "thumb": "/photos/train/thumb/008.webp",
+    "full": "/photos/train/full/008.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#8a8b9a",
+    "taken": "2026-11-29",
+    "faces": 2,
+    "source": "10.jpeg"
+  },
+  {
+    "n": 9,
+    "thumb": "/photos/train/thumb/009.webp",
+    "full": "/photos/train/full/009.webp",
+    "w": 1280,
+    "h": 1088,
+    "color": "#746958",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "11.jpeg"
+  },
+  {
+    "n": 10,
+    "thumb": "/photos/train/thumb/010.webp",
+    "full": "/photos/train/full/010.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#7c6164",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "12.jpeg"
+  },
+  {
+    "n": 11,
+    "thumb": "/photos/train/thumb/011.webp",
+    "full": "/photos/train/full/011.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#857971",
+    "taken": "2026-11-29",
+    "faces": 0,
+    "source": "13.jpeg"
+  },
+  {
+    "n": 12,
+    "thumb": "/photos/train/thumb/012.webp",
+    "full": "/photos/train/full/012.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#857770",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "14.jpeg"
+  },
+  {
+    "n": 13,
+    "thumb": "/photos/train/thumb/013.webp",
+    "full": "/photos/train/full/013.webp",
+    "w": 1280,
+    "h": 963,
+    "color": "#6e634e",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "19.jpeg"
+  },
+  {
+    "n": 14,
+    "thumb": "/photos/train/thumb/014.webp",
+    "full": "/photos/train/full/014.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#5d5454",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "20.jpeg"
+  },
+  {
+    "n": 15,
+    "thumb": "/photos/train/thumb/015.webp",
+    "full": "/photos/train/full/015.webp",
+    "w": 714,
+    "h": 1280,
+    "color": "#513a33",
+    "taken": "2026-11-29",
+    "faces": 2,
+    "source": "21.jpeg"
+  },
+  {
+    "n": 16,
+    "thumb": "/photos/train/thumb/016.webp",
+    "full": "/photos/train/full/016.webp",
+    "w": 768,
+    "h": 1228,
+    "color": "#4f3731",
+    "taken": "2026-11-29",
+    "faces": 2,
+    "source": "22.jpeg"
+  },
+  {
+    "n": 17,
+    "thumb": "/photos/train/thumb/017.webp",
+    "full": "/photos/train/full/017.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#8a8372",
+    "taken": "2026-11-29",
+    "faces": 0,
+    "source": "23.jpeg"
+  },
+  {
+    "n": 18,
+    "thumb": "/photos/train/thumb/018.webp",
+    "full": "/photos/train/full/018.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#66524b",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "24.jpeg"
+  },
+  {
+    "n": 19,
+    "thumb": "/photos/train/thumb/019.webp",
+    "full": "/photos/train/full/019.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#83786b",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "25.jpeg"
+  },
+  {
+    "n": 20,
+    "thumb": "/photos/train/thumb/020.webp",
+    "full": "/photos/train/full/020.webp",
+    "w": 960,
+    "h": 1280,
+    "color": "#574e4d",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "28.jpeg"
+  },
+  {
+    "n": 21,
+    "thumb": "/photos/train/thumb/021.webp",
+    "full": "/photos/train/full/021.webp",
+    "w": 960,
+    "h": 1280,
+    "color": "#534745",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "29.jpeg"
+  },
+  {
+    "n": 22,
+    "thumb": "/photos/train/thumb/022.webp",
+    "full": "/photos/train/full/022.webp",
+    "w": 960,
+    "h": 1280,
+    "color": "#574a47",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "30.jpeg"
+  },
+  {
+    "n": 23,
+    "thumb": "/photos/train/thumb/023.webp",
+    "full": "/photos/train/full/023.webp",
+    "w": 960,
+    "h": 1280,
+    "color": "#584d4b",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "31.jpeg"
+  },
+  {
+    "n": 24,
+    "thumb": "/photos/train/thumb/024.webp",
+    "full": "/photos/train/full/024.webp",
+    "w": 960,
+    "h": 1280,
+    "color": "#4f4543",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "34.jpeg"
+  },
+  {
+    "n": 25,
+    "thumb": "/photos/train/thumb/025.webp",
+    "full": "/photos/train/full/025.webp",
+    "w": 960,
+    "h": 1280,
+    "color": "#5c5657",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "35.jpeg"
+  },
+  {
+    "n": 26,
+    "thumb": "/photos/train/thumb/026.webp",
+    "full": "/photos/train/full/026.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#665249",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "36.jpeg"
+  },
+  {
+    "n": 27,
+    "thumb": "/photos/train/thumb/027.webp",
+    "full": "/photos/train/full/027.webp",
+    "w": 915,
+    "h": 1280,
+    "color": "#5d5652",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "37.jpeg"
+  },
+  {
+    "n": 28,
+    "thumb": "/photos/train/thumb/028.webp",
+    "full": "/photos/train/full/028.webp",
+    "w": 904,
+    "h": 1280,
+    "color": "#87604a",
+    "taken": "2026-11-29",
+    "faces": 0,
+    "source": "38.jpeg"
+  },
+  {
+    "n": 29,
+    "thumb": "/photos/train/thumb/029.webp",
+    "full": "/photos/train/full/029.webp",
+    "w": 809,
+    "h": 1280,
+    "color": "#59585b",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "39.jpeg"
+  },
+  {
+    "n": 30,
+    "thumb": "/photos/train/thumb/030.webp",
+    "full": "/photos/train/full/030.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#97928f",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "40.jpeg"
+  },
+  {
+    "n": 31,
+    "thumb": "/photos/train/thumb/031.webp",
+    "full": "/photos/train/full/031.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#8f6b61",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "41.jpeg"
+  },
+  {
+    "n": 32,
+    "thumb": "/photos/train/thumb/032.webp",
+    "full": "/photos/train/full/032.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#7f6f6d",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "42.jpeg"
+  },
+  {
+    "n": 33,
+    "thumb": "/photos/train/thumb/033.webp",
+    "full": "/photos/train/full/033.webp",
+    "w": 984,
+    "h": 1280,
+    "color": "#938b86",
+    "taken": "2026-11-29",
+    "faces": 0,
+    "source": "43.jpeg"
+  },
+  {
+    "n": 34,
+    "thumb": "/photos/train/thumb/034.webp",
+    "full": "/photos/train/full/034.webp",
+    "w": 951,
+    "h": 1280,
+    "color": "#634639",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "44.jpeg"
+  },
+  {
+    "n": 35,
+    "thumb": "/photos/train/thumb/035.webp",
+    "full": "/photos/train/full/035.webp",
+    "w": 781,
+    "h": 634,
+    "color": "#64504a",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "45.jpeg"
+  },
+  {
+    "n": 36,
+    "thumb": "/photos/train/thumb/036.webp",
+    "full": "/photos/train/full/036.webp",
+    "w": 1280,
+    "h": 1212,
+    "color": "#6b5b53",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "46.jpeg"
+  },
+  {
+    "n": 37,
+    "thumb": "/photos/train/thumb/037.webp",
+    "full": "/photos/train/full/037.webp",
+    "w": 469,
+    "h": 755,
+    "color": "#707680",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "47.jpeg"
+  },
+  {
+    "n": 38,
+    "thumb": "/photos/train/thumb/038.webp",
+    "full": "/photos/train/full/038.webp",
+    "w": 612,
+    "h": 499,
+    "color": "#a48b81",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "48.jpeg"
+  },
+  {
+    "n": 39,
+    "thumb": "/photos/train/thumb/039.webp",
+    "full": "/photos/train/full/039.webp",
+    "w": 1280,
+    "h": 631,
+    "color": "#7c504b",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "49.jpeg"
+  },
+  {
+    "n": 40,
+    "thumb": "/photos/train/thumb/040.webp",
+    "full": "/photos/train/full/040.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#7c6d66",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "50.jpeg"
+  },
+  {
+    "n": 41,
+    "thumb": "/photos/train/thumb/041.webp",
+    "full": "/photos/train/full/041.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#6e5f54",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "51.jpeg"
+  },
+  {
+    "n": 42,
+    "thumb": "/photos/train/thumb/042.webp",
+    "full": "/photos/train/full/042.webp",
+    "w": 591,
+    "h": 1280,
+    "color": "#413732",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "52.jpeg"
+  },
+  {
+    "n": 43,
+    "thumb": "/photos/train/thumb/043.webp",
+    "full": "/photos/train/full/043.webp",
+    "w": 591,
+    "h": 1280,
+    "color": "#473d37",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "53.jpeg"
+  },
+  {
+    "n": 44,
+    "thumb": "/photos/train/thumb/044.webp",
+    "full": "/photos/train/full/044.webp",
+    "w": 591,
+    "h": 1280,
+    "color": "#453c3b",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "54.jpeg"
+  },
+  {
+    "n": 45,
+    "thumb": "/photos/train/thumb/045.webp",
+    "full": "/photos/train/full/045.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#56535e",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "55.jpeg"
+  },
+  {
+    "n": 46,
+    "thumb": "/photos/train/thumb/046.webp",
+    "full": "/photos/train/full/046.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#4e4d4c",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "56.jpeg"
+  },
+  {
+    "n": 47,
+    "thumb": "/photos/train/thumb/047.webp",
+    "full": "/photos/train/full/047.webp",
+    "w": 578,
+    "h": 1280,
+    "color": "#886b63",
+    "taken": "2026-11-29",
+    "faces": 2,
+    "source": "57.jpeg"
+  },
+  {
+    "n": 48,
+    "thumb": "/photos/train/thumb/048.webp",
+    "full": "/photos/train/full/048.webp",
+    "w": 1280,
+    "h": 720,
+    "color": "#4f4f4f",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "58.jpeg"
+  },
+  {
+    "n": 49,
+    "thumb": "/photos/train/thumb/049.webp",
+    "full": "/photos/train/full/049.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#626262",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "59.jpeg"
+  },
+  {
+    "n": 50,
+    "thumb": "/photos/train/thumb/050.webp",
+    "full": "/photos/train/full/050.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#514d4a",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "60.jpeg"
+  },
+  {
+    "n": 51,
+    "thumb": "/photos/train/thumb/051.webp",
+    "full": "/photos/train/full/051.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#45342d",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "61.jpeg"
+  },
+  {
+    "n": 52,
+    "thumb": "/photos/train/thumb/052.webp",
+    "full": "/photos/train/full/052.webp",
+    "w": 1280,
+    "h": 720,
+    "color": "#705a4d",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "62.jpeg"
+  },
+  {
+    "n": 53,
+    "thumb": "/photos/train/thumb/053.webp",
+    "full": "/photos/train/full/053.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#62544f",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "63.jpeg"
+  },
+  {
+    "n": 54,
+    "thumb": "/photos/train/thumb/054.webp",
+    "full": "/photos/train/full/054.webp",
+    "w": 720,
+    "h": 1280,
+    "color": "#705845",
+    "taken": "2026-11-29",
+    "faces": 1,
+    "source": "64.jpeg"
+  }
+]
+</file>
+
+<file path="lib/gsap.ts">
+"use client";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+if (typeof window !== "undefined") {
+  gsap.registerPlugin(ScrollTrigger);
+  // iOS/Android URL-bar show/hide must not re-layout every pinned section.
+  ScrollTrigger.config({ ignoreMobileResize: true });
+}
+
+export const MOTION_OK = "(prefers-reduced-motion: no-preference)";
+export const REDUCED = "(prefers-reduced-motion: reduce)";
+
+export { gsap, ScrollTrigger };
+</file>
+
+<file path="lib/scroll.ts">
+"use client";
+import type Lenis from "lenis";
+
+/** Tiny singleton so any component can pause / scroll the page. */
+let lenis: Lenis | null = null;
+
+export const setLenis = (l: Lenis | null) => { lenis = l; };
+export const getLenis = () => lenis;
+
+export function scrollToTarget(target: string | number | HTMLElement, immediate = false) {
+  if (lenis) {
+    lenis.scrollTo(target, { immediate, duration: immediate ? 0 : 2.2 });
+    return;
+  }
+  if (typeof target === "number") window.scrollTo({ top: target, behavior: immediate ? "auto" : "smooth" });
+  else {
+    const el = typeof target === "string" ? document.querySelector(target) : target;
+    el?.scrollIntoView({ behavior: immediate ? "auto" : "smooth" });
+  }
+}
+
+/** Reference-counted, so stacked overlays (index grid + lightbox) unlock correctly. */
+let locks = 0;
+export function lockScroll(locked: boolean) {
+  locks = Math.max(0, locks + (locked ? 1 : -1));
+  const on = locks > 0;
+  if (lenis) { if (on) lenis.stop(); else lenis.start(); }
+  document.documentElement.style.overflow = on ? "hidden" : "";
+}
+</file>
+
+<file path="lib/utils.ts">
+import { clsx, type ClassValue } from "clsx";
+import { twMerge } from "tailwind-merge";
+
+export function cn(...inputs: ClassValue[]) {
+  return twMerge(clsx(inputs));
+}
+
+export const clamp = (v: number, min: number, max: number) => Math.min(max, Math.max(min, v));
+
+export const prefersReducedMotion = () =>
+  typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+</file>
+
+<file path="public/audio/README.txt">
+Put your own recording here as:  birthday-song.mp3
+(MP3, ideally under 5 MB). The "Play my song" button appears automatically
+once this file exists. Nothing autoplays: the song starts when Kira taps
+"Open your universe", and she can pause it any time.
+</file>
+
+<file path="scripts/frames_photos.py">
+#!/usr/bin/env python3
+"""
+"Frames of you" builder
+=======================
+
+Picks the best N unique photos (default 22, one per year) from a folder and
+all its sub-folders, and makes them the website's main photos: the photo wall
+("22 frames of you"), the five favourites and the memories.
+
+    python scripts/frames_photos.py "/path/to/folder"              # preview
+    python scripts/frames_photos.py "/path/to/folder" --apply      # do it
+    npm run dev                                                    # see it
+
+Run it from the project folder (the one with package.json).
+
+How it chooses
+--------------
+1. Finds every photo (JPG, PNG, WebP, HEIC, TIFF, BMP), skipping hidden
+   folders and tiny images.
+2. Removes exact copies and near-duplicates (resized, re-saved, WhatsApp
+   copies), keeping the best-quality version. Same method as the train script.
+3. Sorts them by the date they were taken and splits the timeline into N equal
+   stretches, then takes the best photo from each stretch, so the selection
+   covers your whole time together instead of 22 shots from one evening.
+   "Best" = a visible face, sharp (not blurry), high resolution.
+4. Finds the face in each chosen photo and records where it is, so wherever
+   the website crops a photo (favourites, grid thumbnails) the face stays in
+   frame.
+
+What it writes
+--------------
+  photos/01.jpg … photos/22.jpg   the chosen photos, upright, max 2400 px
+  photos/focus.json               where the face is in each photo
+The previous contents of photos/ are moved to .cache/photos-backup-<time>/,
+never deleted.
+
+Options
+-------
+  --count 22      how many photos to choose
+  --apply         actually write (without it, only a preview is printed)
+  --threshold 6   near-duplicate sensitivity (same as the train script)
+  --preview       also save frames-preview.jpg showing the chosen photos
+
+Needs the same packages as the train script:
+  pip install pillow imagehash "opencv-python<5" numpy pillow-heif
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import math
+import shutil
+import sys
+from datetime import datetime
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+try:
+    import cv2
+    import imagehash
+    import numpy as np
+    from PIL import Image
+    from train_photos import EXTS, FaceFinder, Photo, busiest_square, load, sha1_of, taken_date
+except ImportError as e:
+    sys.exit(f"Missing package ({e.name}). Run:\n  pip install pillow imagehash 'opencv-python<5' numpy pillow-heif\n"
+             "and keep this script next to train_photos.py in the scripts/ folder.")
+
+MAX_SIDE = 2400
+IMAGE_EXTS_IN_PROJECT = {".jpg", ".jpeg", ".png", ".webp", ".avif", ".tif", ".tiff", ".heic", ".heif"}
+
+
+def sharpness(img: Image.Image) -> float:
+    """Variance of the Laplacian: higher = sharper."""
+    small = img.copy()
+    small.thumbnail((640, 640))
+    gray = cv2.cvtColor(np.asarray(small), cv2.COLOR_RGB2GRAY)
+    return float(cv2.Laplacian(gray, cv2.CV_64F).var())
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description="Choose the best unique photos for 'frames of you'.")
+    ap.add_argument("folder", type=Path)
+    ap.add_argument("--project", type=Path, default=Path.cwd())
+    ap.add_argument("--count", type=int, default=22)
+    ap.add_argument("--threshold", type=int, default=6)
+    ap.add_argument("--min-side", type=int, default=600)
+    ap.add_argument("--apply", action="store_true", help="write the photos (default: preview only)")
+    ap.add_argument("--preview", action="store_true", help="save frames-preview.jpg")
+    args = ap.parse_args()
+
+    src = args.folder.expanduser().resolve()
+    project = args.project.resolve()
+    if not src.is_dir():
+        sys.exit(f"Folder not found: {src}")
+    if not (project / "package.json").exists():
+        sys.exit("Run this from the website folder (the one with package.json), or pass --project.")
+    dest = project / "photos"
+
+    # 1. find + read
+    files = sorted(
+        p for p in src.rglob("*")
+        if p.is_file() and p.suffix.lower() in EXTS and not any(x.startswith(".") for x in p.relative_to(src).parts)
+    )
+    print(f"Scanning {src}\n  {len(files)} image files found")
+    photos: list[Photo] = []
+    for i, p in enumerate(files, 1):
+        try:
+            img = load(p)
+        except Exception:
+            continue
+        if min(img.size) < args.min_side:
+            continue
+        photos.append(Photo(path=p, sha1=sha1_of(p), width=img.width, height=img.height, size=p.stat().st_size,
+                            taken=taken_date(p), phash=imagehash.phash(img), dhash=imagehash.dhash(img)))
+        if i % 25 == 0:
+            print(f"  read {i}/{len(files)}")
+
+    # 2. de-duplicate (exact, then near), best copy first
+    by_sha: dict[str, Photo] = {}
+    for ph in photos:
+        by_sha.setdefault(ph.sha1, ph)
+    unique: list[Photo] = []
+    for ph in sorted(by_sha.values(), key=lambda q: (-q.pixels, -q.size)):
+        if not any((u.phash - ph.phash) <= args.threshold and (u.dhash - ph.dhash) <= args.threshold + 4 for u in unique):
+            unique.append(ph)
+    unique.sort(key=lambda q: (q.taken, str(q.path)))
+    print(f"  {len(photos) - len(unique)} duplicates removed → {len(unique)} unique photos")
+    if not unique:
+        sys.exit("No usable photos found.")
+
+    # 3. score + pick the best from each stretch of time
+    finder = FaceFinder(project / ".cache")
+    count = min(args.count, len(unique))
+    scored = []
+    print("  looking for faces and sharpness…")
+    for ph in unique:
+        img = load(ph.path)
+        faces, precise = finder.find(np.asarray(img))
+        scored.append({"ph": ph, "faces": faces, "precise": precise, "sharp": sharpness(img)})
+    max_sharp = max(s["sharp"] for s in scored) or 1
+    max_px = max(s["ph"].pixels for s in scored) or 1
+    for s in scored:
+        s["score"] = (1.0 if s["faces"] else 0) + 0.6 * (s["sharp"] / max_sharp) + 0.3 * (s["ph"].pixels / max_px)
+
+    chosen = []
+    for k in range(count):
+        lo = math.floor(k * len(scored) / count)
+        hi = max(lo + 1, math.floor((k + 1) * len(scored) / count))
+        chosen.append(max(scored[lo:hi], key=lambda s: s["score"]))
+
+    for i, s in enumerate(chosen, 1):
+        tag = "face " if s["faces"] else "scene"
+        print(f"  {i:02d}  {s['ph'].taken:%Y-%m-%d}  {tag}  {s['ph'].path.relative_to(src)}")
+    print(f"\n{count} photos chosen from {len(unique)} unique ones "
+          f"({sum(bool(s['faces']) for s in chosen)} with a visible face).")
+
+    if not args.apply:
+        print("Preview only. Run again with --apply to put them on the website.")
+        return
+
+    # 4. back up the current photos/, then write the new set
+    dest.mkdir(exist_ok=True)
+    old = [p for p in dest.iterdir() if p.is_file() and (p.suffix.lower() in IMAGE_EXTS_IN_PROJECT or p.name == "focus.json")]
+    if old:
+        backup = project / ".cache" / f"photos-backup-{datetime.now():%Y%m%d-%H%M%S}"
+        backup.mkdir(parents=True)
+        for p in old:
+            shutil.move(str(p), backup / p.name)
+        print(f"  previous {len(old)} files moved to {backup.relative_to(project)}")
+
+    width = max(2, len(str(count)))
+    focus = {}
+    tiles = []
+    for i, s in enumerate(chosen, 1):
+        img = load(s["ph"].path)
+        w, h = img.size
+        if s["faces"]:
+            x0 = min(f[0] for f in s["faces"]); x1 = max(f[0] + f[2] for f in s["faces"])
+            y0 = min(f[1] for f in s["faces"]); y1 = max(f[1] + f[3] for f in s["faces"])
+            fx, fy = (x0 + x1) / 2 / w, (y0 + y1) / 2 / h
+        else:
+            side = min(w, h)
+            bx, by = busiest_square(np.asarray(img), side)
+            fx, fy = (bx + side / 2) / w, (by + side / 2) / h
+        img.thumbnail((MAX_SIDE, MAX_SIDE), Image.LANCZOS)
+        name = f"{i:0{width}d}.jpg"
+        img.save(dest / name, "JPEG", quality=92, optimize=True)
+        focus[name] = [round(fx, 3), round(fy, 3)]
+        if args.preview:
+            t = img.copy(); t.thumbnail((240, 240)); tiles.append(t)
+
+    (dest / "focus.json").write_text(json.dumps(focus, indent=2) + "\n", encoding="utf-8")
+
+    if args.preview and tiles:
+        cols = 11
+        sheet = Image.new("RGB", (cols * 244, math.ceil(len(tiles) / cols) * 244), (250, 249, 245))
+        for i, t in enumerate(tiles):
+            sheet.paste(t, ((i % cols) * 244 + (244 - t.width) // 2, (i // cols) * 244 + (244 - t.height) // 2))
+        sheet.save(project / "frames-preview.jpg", quality=85)
+        print("  preview → frames-preview.jpg")
+
+    print(f"\nDone: photos/01.jpg … photos/{count:0{width}d}.jpg written.")
+    print("Run `npm run dev` (it prepares them automatically) and check the photo wall and favourites.")
+    print("Tip: the favourites in content/kira.ts pick photos by these numbers (photo: 1 … photo: "
+          f"{count}).")
+
+
+if __name__ == "__main__":
+    main()
+</file>
+
+<file path="scripts/photos.mjs">
+/**
+ * Photo pipeline — turns whatever is in /photos into web-ready images.
+ *
+ *   1. Drop Kira's photos into /photos. A photo's number comes from its
+ *      file name: 07.jpg is photo 7, 41.jpeg is photo 41. Files without a
+ *      number in front (beach.jpg) get the next free number.
+ *   2. Run `npm run photos` (it also runs automatically before dev and build).
+ *
+ * For every photo it writes
+ *   public/photos/thumb/NN.webp   320px  — square, for the index grid
+ *   public/photos/md/NN.webp      720px  — natural shape, for the photo wall
+ *   public/photos/full/NN.webp   1600px  — the lightbox, the exhibition
+ * and records size, dominant colour and face position in content/photos.generated.json
+ * (used as a placeholder so nothing jumps while loading).
+ *
+ * Unchanged photos are skipped, so re-runs are fast. If /photos is missing
+ * (e.g. on Vercel, where you don't upload originals) it keeps the existing output.
+ */
+import { existsSync } from "node:fs";
+import { mkdir, readdir, readFile, rm, stat, writeFile } from "node:fs/promises";
+import path from "node:path";
+import sharp from "sharp";
+
+const ROOT = process.cwd();
+const SRC = path.join(ROOT, "photos");
+const OUT = path.join(ROOT, "public", "photos");
+const MANIFEST = path.join(ROOT, "content", "photos.generated.json");
+const OK = /\.(jpe?g|png|webp|avif|tiff?)$/i;
+
+if (!existsSync(SRC)) {
+  console.log("photos: no /photos folder, keeping existing optimised images.");
+  process.exit(0);
+}
+
+const files = (await readdir(SRC))
+  .filter((f) => OK.test(f))
+  .sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: "base" }));
+
+const skipped = (await readdir(SRC)).filter((f) => /\.(heic|heif)$/i.test(f));
+if (skipped.length) console.warn(`photos: skipped ${skipped.length} HEIC file(s) — export them as JPG first.`);
+if (!files.length) { console.warn("photos: /photos is empty."); process.exit(0); }
+
+await mkdir(path.join(OUT, "thumb"), { recursive: true });
+await mkdir(path.join(OUT, "full"), { recursive: true });
+await mkdir(path.join(OUT, "md"), { recursive: true });
+
+// optional: where the face is in each photo (written by scripts/frames_photos.py)
+let focus = {};
+try { focus = JSON.parse(await readFile(path.join(SRC, "focus.json"), "utf8")); } catch {}
+
+let previous = [];
+try { previous = JSON.parse(await readFile(MANIFEST, "utf8")); } catch {}
+
+// A file's photo number comes from its name: 41.jpeg → photo 41.
+// Files without a number in front (beach.jpg) get the next free number.
+const used = new Set();
+const ids = files.map((f) => {
+  const m = /^(\d+)/.exec(f);
+  const n = m ? Number(m[1]) : NaN;
+  if (Number.isFinite(n) && n > 0 && !used.has(n)) { used.add(n); return n; }
+  return null;
+});
+let next = 1;
+for (const [i, n] of ids.entries()) {
+  if (n !== null) continue;
+  while (used.has(next)) next++;
+  ids[i] = next;
+  used.add(next);
+}
+
+const manifest = [];
+let made = 0;
+for (const [i, file] of files.entries()) {
+  const id = String(ids[i]).padStart(2, "0");
+  const src = path.join(SRC, file);
+  const st = await stat(src);
+  const [fx, fy] = focus[file] ?? [0.5, 0.5];
+  const key = `${file}:${st.size}:${Math.round(st.mtimeMs)}:${fx},${fy}`;
+  const thumb = `/photos/thumb/${id}.webp`;
+  const full = `/photos/full/${id}.webp`;
+  const md = `/photos/md/${id}.webp`;
+  const prev = previous.find((p) => p.id === id);
+
+  if (prev?.key === key && existsSync(path.join(ROOT, "public", thumb)) && existsSync(path.join(ROOT, "public", full)) && existsSync(path.join(ROOT, "public", md)) && prev.md) {
+    manifest.push(prev);
+    continue;
+  }
+
+  const img = sharp(src).rotate(); // respect phone EXIF orientation
+  const fullInfo = await img.clone()
+    .resize({ width: 1600, height: 1600, fit: "inside", withoutEnlargement: true })
+    .webp({ quality: 80 })
+    .toFile(path.join(OUT, "full", `${id}.webp`));
+  await img.clone()
+    .resize({ width: 720, height: 1100, fit: "inside", withoutEnlargement: true })
+    .webp({ quality: 76 })
+    .toFile(path.join(OUT, "md", `${id}.webp`));
+  // square thumbnail: centred on the face when we know where it is
+  if (focus[file]) {
+    const { data, info } = await img.clone().toBuffer({ resolveWithObject: true });
+    const side = Math.min(info.width, info.height);
+    const left = Math.round(Math.min(info.width - side, Math.max(0, fx * info.width - side / 2)));
+    const top = Math.round(Math.min(info.height - side, Math.max(0, fy * info.height - side * 0.42)));
+    await sharp(data).extract({ left, top, width: side, height: side })
+      .resize(320, 320).webp({ quality: 72 }).toFile(path.join(OUT, "thumb", `${id}.webp`));
+  } else {
+    await img.clone()
+      .resize({ width: 320, height: 320, fit: "cover", position: "attention" })
+      .webp({ quality: 72 })
+      .toFile(path.join(OUT, "thumb", `${id}.webp`));
+  }
+  const { dominant } = await sharp(src).rotate().resize(32).stats();
+  const color = "#" + [dominant.r, dominant.g, dominant.b].map((v) => v.toString(16).padStart(2, "0")).join("");
+
+  manifest.push({ id, file, key, thumb, md, full, w: fullInfo.width, h: fullInfo.height, color, fx, fy });
+  made++;
+}
+
+// remove outputs for photos that no longer exist (and anything copied there by hand)
+for (const dir of ["thumb", "md", "full"]) {
+  for (const f of await readdir(path.join(OUT, dir))) {
+    if (!manifest.some((m) => `${m.id}.webp` === f)) await rm(path.join(OUT, dir, f));
+  }
+}
+
+manifest.sort((a, b) => Number(a.id) - Number(b.id));
+await writeFile(MANIFEST, JSON.stringify(manifest, null, 2) + "\n");
+console.log(`photos: ${manifest.length} ready (${made} processed, ${manifest.length - made} unchanged).`);
+</file>
+
+<file path="scripts/rename_photos.py">
+#!/usr/bin/env python3
+"""
+Rename every photo in a folder to 01.jpg, 02.jpg, 03.jpg … in place.
+
+    python rename_photos.py "/path/to/folder"            # preview only
+    python rename_photos.py "/path/to/folder" --apply    # actually rename
+    python rename_photos.py "/path/to/folder" --undo     # put the old names back
+
+Order: by the date each photo was taken (EXIF), oldest first. Photos without
+that date use the file's modified time. Use --by name to keep the current
+alphabetical order instead.
+
+Safe by design:
+  • Without --apply it only prints what it would do.
+  • Renames in two steps (to temporary names first), so 05.jpg can never
+    overwrite another file that's already called 05.jpg.
+  • Saves rename-log.csv in the folder so --undo can restore the old names.
+  • Only touches image files directly in that folder (not sub-folders),
+    skips hidden files.
+
+Needs Pillow for reading dates:  pip install pillow   (pillow-heif for HEIC dates)
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import sys
+import uuid
+from datetime import datetime
+from pathlib import Path
+
+try:
+    from PIL import Image
+except ImportError:
+    sys.exit("Missing Pillow. Run:  pip install pillow")
+
+try:
+    from pillow_heif import register_heif_opener
+    register_heif_opener()
+except ImportError:
+    pass
+
+IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp", ".heic", ".heif", ".tif", ".tiff", ".bmp", ".gif", ".avif"}
+LOG_NAME = "rename-log.csv"
+
+
+def taken(path: Path) -> datetime:
+    try:
+        exif = Image.open(path).getexif()
+        raw = exif.get_ifd(0x8769).get(36867) or exif.get(306)  # DateTimeOriginal / DateTime
+        if raw:
+            return datetime.strptime(str(raw).strip()[:19], "%Y:%m:%d %H:%M:%S")
+    except Exception:
+        pass
+    return datetime.fromtimestamp(path.stat().st_mtime)
+
+
+def two_step_rename(folder: Path, pairs: list[tuple[str, str]]) -> None:
+    """Rename old→new without collisions: old → temp → new."""
+    temps = []
+    for old, new in pairs:
+        tmp = f".tmp-{uuid.uuid4().hex}{Path(old).suffix}"
+        (folder / old).rename(folder / tmp)
+        temps.append((tmp, new))
+    for tmp, new in temps:
+        (folder / tmp).rename(folder / new)
+
+
+def undo(folder: Path) -> None:
+    log = folder / LOG_NAME
+    if not log.exists():
+        sys.exit(f"No {LOG_NAME} in {folder}, nothing to undo.")
+    with open(log, newline="", encoding="utf-8") as f:
+        rows = list(csv.DictReader(f))
+    pairs = [(r["new"], r["old"]) for r in rows if (folder / r["new"]).exists()]
+    two_step_rename(folder, pairs)
+    log.unlink()
+    print(f"Restored {len(pairs)} original names.")
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description="Rename photos in a folder to 01, 02, 03 …")
+    ap.add_argument("folder", type=Path)
+    ap.add_argument("--apply", action="store_true", help="actually rename (default is preview only)")
+    ap.add_argument("--by", choices=["date", "name"], default="date", help="order by date taken (default) or current name")
+    ap.add_argument("--start", type=int, default=1, help="first number (default 1)")
+    ap.add_argument("--undo", action="store_true", help="restore the names from rename-log.csv")
+    args = ap.parse_args()
+
+    folder = args.folder.expanduser().resolve()
+    if not folder.is_dir():
+        sys.exit(f"Folder not found: {folder}")
+    if args.undo:
+        return undo(folder)
+    if (folder / LOG_NAME).exists() and args.apply:
+        sys.exit(f"{LOG_NAME} already exists from an earlier rename. Run --undo first, or delete the log.")
+
+    files = [p for p in folder.iterdir()
+             if p.is_file() and not p.name.startswith(".") and p.suffix.lower() in IMAGE_EXTS]
+    if not files:
+        sys.exit("No photos found in that folder.")
+
+    if args.by == "date":
+        files.sort(key=lambda p: (taken(p), p.name.lower()))
+    else:
+        files.sort(key=lambda p: p.name.lower())
+
+    width = max(2, len(str(args.start + len(files) - 1)))
+    pairs = []
+    for i, p in enumerate(files, args.start):
+        ext = p.suffix.lower().replace(".jpeg", ".jpg")
+        pairs.append((p.name, f"{i:0{width}d}{ext}"))
+
+    for old, new in pairs:
+        print(f"  {old:<45} → {new}" if old != new else f"  {old:<45}   (unchanged)")
+    heic = sum(1 for _, n in pairs if n.endswith((".heic", ".heif")))
+    print(f"\n{len(pairs)} photos, ordered by {'date taken' if args.by == 'date' else 'name'}.")
+    if heic:
+        print(f"Note: {heic} HEIC file(s). The website's photo script needs JPG/PNG/WebP — export those as JPG.")
+
+    if not args.apply:
+        print("Preview only. Run again with --apply to rename.")
+        return
+
+    two_step_rename(folder, [(o, n) for o, n in pairs if o != n])
+    with open(folder / LOG_NAME, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=["old", "new"])
+        w.writeheader()
+        w.writerows({"old": o, "new": n} for o, n in pairs)
+    print(f"Renamed. Old names saved in {LOG_NAME} (use --undo to restore).")
+
+
+if __name__ == "__main__":
+    main()
+</file>
+
+<file path="scripts/train_caption_list.py">
+#!/usr/bin/env python3
+"""Print a ready-to-paste caption list for every photo on the train.
+
+    python scripts/train_caption_list.py
+
+Run from the project folder. Copy the output into `trainCaptions` in
+content/kira.ts and write a caption between the quotes on each line.
+"""
+import json
+from pathlib import Path
+
+entries = json.loads(Path("content/train.generated.json").read_text(encoding="utf-8"))
+if not entries:
+    raise SystemExit("The train has no photos of its own yet. Run scripts/train_photos.py first.")
+
+print("const trainCaptions: Record<string, string> = {")
+for i, e in enumerate(entries, 1):
+    src = e.get("source", "")
+    taken = e.get("taken", "")
+    hint = "  ".join(x for x in (taken, src) if x)
+    print(f'  {i}: "",{"  // " + hint if hint else ""}')
+print("};")
+</file>
+
+<file path="scripts/train_photos.py">
+#!/usr/bin/env python3
+"""
+Photo train builder
+===================
+
+Takes every photo in a folder (and all its sub-folders), throws away
+duplicates and near-duplicates, crops each one square with the face
+centred, and writes them into the website so the photo train uses them.
+
+    python scripts/train_photos.py "/path/to/your/folder"
+
+Run it from the project root (the folder that has package.json).
+Re-run it any time you add photos; it rebuilds the train from scratch.
+
+What it does
+------------
+1. Finds photos recursively: JPG, PNG, WebP, HEIC/HEIF (iPhone), TIFF, BMP.
+2. Removes duplicates:
+   - exact copies (same bytes), and
+   - near-duplicates (same picture resized, re-saved, sent over WhatsApp,
+     slightly edited) using perceptual hashes. The best-quality copy is kept.
+3. Fixes phone rotation (EXIF), sorts by the date the photo was taken.
+4. Finds faces (OpenCV YuNet, falling back to Haar cascades) and makes a
+   square crop with the face(s) a little above centre, zooming in when the
+   face is small. No face (back of the head, scenery)? It picks the most
+   detailed area instead.
+5. Writes
+     public/photos/train/thumb/001.webp   square crop for the carriage
+     public/photos/train/full/001.webp    whole photo for the full-screen view
+     content/train.generated.json         list the website reads
+
+Install once:
+    pip install pillow imagehash "opencv-python<5" numpy pillow-heif
+
+Options:
+    --max 120            keep at most N photos (picked evenly across time)
+    --threshold 6        how similar counts as a duplicate (0 = only identical,
+                         higher = stricter de-duplication). Default 6.
+    --min-side 400       skip images smaller than this (icons, thumbnails)
+    --preview            also save train-preview.jpg showing every crop
+    --dry-run            report what would happen, write nothing
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import math
+import shutil
+import sys
+import urllib.request
+from dataclasses import dataclass, field
+from datetime import datetime
+from pathlib import Path
+
+try:
+    import cv2
+    import imagehash
+    import numpy as np
+    from PIL import Image, ImageOps
+except ImportError as e:  # pragma: no cover
+    sys.exit(f"Missing package ({e.name}). Run:\n  pip install pillow imagehash 'opencv-python<5' numpy pillow-heif")
+
+try:  # iPhone HEIC support (optional)
+    from pillow_heif import register_heif_opener
+
+    register_heif_opener()
+    HEIC = True
+except ImportError:
+    HEIC = False
+
+Image.MAX_IMAGE_PIXELS = 200_000_000
+
+EXTS = {".jpg", ".jpeg", ".png", ".webp", ".tif", ".tiff", ".bmp"} | ({".heic", ".heif"} if HEIC else set())
+THUMB = 360          # carriage crop (px, square)
+FULL = 1600          # full-screen view (px, longest side)
+YUNET_URL = (
+    "https://github.com/opencv/opencv_zoo/raw/main/models/"
+    "face_detection_yunet/face_detection_yunet_2023mar.onnx"
+)
+
+
+# ─────────────────────────────── helpers ───────────────────────────────
+@dataclass
+class Photo:
+    path: Path
+    sha1: str
+    width: int
+    height: int
+    size: int
+    taken: datetime
+    phash: imagehash.ImageHash
+    dhash: imagehash.ImageHash
+    faces: int = 0
+    dupes: list[Path] = field(default_factory=list)
+
+    @property
+    def pixels(self) -> int:
+        return self.width * self.height
+
+
+def load(path: Path) -> Image.Image:
+    img = Image.open(path)
+    img = ImageOps.exif_transpose(img)  # respect phone rotation
+    return img.convert("RGB")
+
+
+def taken_date(path: Path) -> datetime:
+    """EXIF 'date taken' if present, otherwise the file's modified time."""
+    try:
+        exif = Image.open(path).getexif()
+        raw = exif.get_ifd(0x8769).get(36867) or exif.get(306)  # DateTimeOriginal / DateTime
+        if raw:
+            return datetime.strptime(str(raw).strip()[:19], "%Y:%m:%d %H:%M:%S")
+    except Exception:
+        pass
+    return datetime.fromtimestamp(path.stat().st_mtime)
+
+
+def sha1_of(path: Path) -> str:
+    h = hashlib.sha1()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+# ─────────────────────────────── faces ───────────────────────────────
+class FaceFinder:
+    def __init__(self, cache_dir: Path):
+        self.yunet = None
+        model = cache_dir / "face_detection_yunet_2023mar.onnx"
+        if hasattr(cv2, "FaceDetectorYN"):
+            try:
+                if not model.exists() or model.stat().st_size < 100_000:
+                    cache_dir.mkdir(parents=True, exist_ok=True)
+                    print("  downloading face model (one time, ~230 KB)…")
+                    urllib.request.urlretrieve(YUNET_URL, model)
+                    if model.stat().st_size < 100_000:  # got an error page, not the model
+                        model.unlink()
+                        raise RuntimeError("download incomplete")
+                self.yunet = cv2.FaceDetectorYN.create(str(model), "", (320, 320), 0.7, 0.3, 5000)
+            except Exception as e:
+                self.yunet = None
+                print(f"  ! better face model unavailable ({e}); using OpenCV's built-in detector")
+        self.cascades = []
+        base = getattr(getattr(cv2, "data", None), "haarcascades", "")
+        for name in ("haarcascade_frontalface_default.xml", "haarcascade_profileface.xml"):
+            c = cv2.CascadeClassifier(base + name) if base else None
+            if c is not None and not c.empty():
+                self.cascades.append(c)
+        if self.yunet is None and not self.cascades:
+            print('  ! no face detector available — crops will use the most detailed area. Try: pip install "opencv-python<5"')
+
+    def find(self, rgb: np.ndarray) -> tuple[list[tuple[float, float, float, float]], bool]:
+        """Faces as (x, y, w, h) in the image's pixels, and whether the detector is the precise one."""
+        h, w = rgb.shape[:2]
+        scale = min(1.0, 1024 / max(w, h))
+        small = cv2.resize(rgb, (round(w * scale), round(h * scale))) if scale < 1 else rgb
+        bgr = cv2.cvtColor(small, cv2.COLOR_RGB2BGR)
+        boxes: list[tuple[float, float, float, float]] = []
+
+        if self.yunet is not None:
+            try:
+                self.yunet.setInputSize((bgr.shape[1], bgr.shape[0]))
+                _, found = self.yunet.detect(bgr)
+                if found is not None:
+                    boxes = [tuple(map(float, f[:4])) for f in found if f[14] >= 0.7]
+            except cv2.error:
+                pass
+
+        precise = bool(boxes)
+        if not boxes and self.cascades:
+            gray = cv2.equalizeHist(cv2.cvtColor(bgr, cv2.COLOR_BGR2GRAY))
+            min_side = max(24, int(min(gray.shape) * 0.06))
+            for cascade in self.cascades:
+                found = cascade.detectMultiScale(gray, 1.1, 9, minSize=(min_side, min_side))
+                boxes = [tuple(map(float, b)) for b in found]
+                if boxes:
+                    break
+
+        return [(x / scale, y / scale, bw / scale, bh / scale) for x, y, bw, bh in boxes], precise
+
+
+def busiest_square(rgb: np.ndarray, side: int) -> tuple[int, int]:
+    """No face: place the square over the most detailed area (slight bias upward)."""
+    h, w = rgb.shape[:2]
+    k = 256 / max(w, h)
+    small = cv2.resize(rgb, (max(1, round(w * k)), max(1, round(h * k))))
+    gray = cv2.cvtColor(small, cv2.COLOR_RGB2GRAY).astype(np.float32)
+    mag = cv2.GaussianBlur(np.hypot(cv2.Sobel(gray, cv2.CV_32F, 1, 0), cv2.Sobel(gray, cv2.CV_32F, 0, 1)), (0, 0), 6)
+    s = max(1, round(side * k))
+    best, best_xy = -1.0, ((w - side) // 2, (h - side) // 2)
+    steps = 24
+    for i in range(steps + 1):
+        x = round((small.shape[1] - s) * i / steps) if small.shape[1] > s else 0
+        for j in range(steps + 1):
+            y = round((small.shape[0] - s) * j / steps) if small.shape[0] > s else 0
+            score = float(mag[y:y + s, x:x + s].sum()) * (1.08 - 0.16 * (y / max(1, small.shape[0])))
+            if score > best:
+                best, best_xy = score, (round(x / k), round(y / k))
+            if small.shape[0] <= s:
+                break
+        if small.shape[1] <= s:
+            break
+    return best_xy
+
+
+def face_crop(rgb: np.ndarray, faces, precise: bool) -> tuple[int, int, int]:
+    """Square (x, y, side) with faces centred horizontally and a little above centre.
+    Only the precise detector is trusted to zoom in; the fallback one just re-centres."""
+    h, w = rgb.shape[:2]
+    full = min(w, h)
+    if faces:
+        x0 = min(f[0] for f in faces); y0 = min(f[1] for f in faces)
+        x1 = max(f[0] + f[2] for f in faces); y1 = max(f[1] + f[3] for f in faces)
+        fw, fh = x1 - x0, y1 - y0
+        cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+        # zoom so the face(s) fill a pleasant share of the carriage, never beyond the photo
+        side = int(min(full, max(full * 0.6, max(fw, fh) * 3.2))) if precise else full
+        x = int(round(cx - side / 2))
+        y = int(round(cy - side * 0.42))  # eyes slightly above centre
+    else:
+        side = full
+        x, y = busiest_square(rgb, side)
+    x = max(0, min(w - side, x))
+    y = max(0, min(h - side, y))
+    return x, y, side
+
+
+# ─────────────────────────────── main ───────────────────────────────
+def main() -> None:
+    ap = argparse.ArgumentParser(description="Build the photo train from a folder of photos.")
+    ap.add_argument("folder", type=Path, help="folder to scan (sub-folders included)")
+    ap.add_argument("--project", type=Path, default=Path.cwd(), help="website project root (default: current folder)")
+    ap.add_argument("--max", type=int, default=0, help="keep at most N photos, evenly across time (0 = all)")
+    ap.add_argument("--threshold", type=int, default=6, help="near-duplicate sensitivity (default 6)")
+    ap.add_argument("--min-side", type=int, default=400, help="skip images smaller than this many pixels")
+    ap.add_argument("--preview", action="store_true", help="save train-preview.jpg with every crop")
+    ap.add_argument("--dry-run", action="store_true", help="report only, write nothing")
+    args = ap.parse_args()
+
+    src: Path = args.folder.expanduser().resolve()
+    project: Path = args.project.resolve()
+    if not src.is_dir():
+        sys.exit(f"Folder not found: {src}")
+    if not (project / "package.json").exists():
+        sys.exit("Run this from the website folder (the one with package.json), or pass --project.")
+
+    out_thumb = project / "public" / "photos" / "train" / "thumb"
+    out_full = project / "public" / "photos" / "train" / "full"
+    manifest_path = project / "content" / "train.generated.json"
+
+    # 1. find files
+    files = sorted(
+        p for p in src.rglob("*")
+        if p.is_file() and p.suffix.lower() in EXTS and not any(part.startswith(".") for part in p.relative_to(src).parts)
+    )
+    heic_skipped = [p for p in src.rglob("*") if p.suffix.lower() in {".heic", ".heif"}] if not HEIC else []
+    print(f"Scanning {src}\n  {len(files)} image files found")
+    if heic_skipped:
+        print(f"  ! {len(heic_skipped)} HEIC files skipped — run `pip install pillow-heif` to include them")
+
+    # 2. read + hash
+    photos: list[Photo] = []
+    unreadable = small = 0
+    for i, p in enumerate(files, 1):
+        try:
+            img = load(p)
+        except Exception:
+            unreadable += 1
+            continue
+        if min(img.size) < args.min_side:
+            small += 1
+            continue
+        photos.append(Photo(
+            path=p, sha1=sha1_of(p), width=img.width, height=img.height, size=p.stat().st_size,
+            taken=taken_date(p), phash=imagehash.phash(img), dhash=imagehash.dhash(img),
+        ))
+        if i % 25 == 0:
+            print(f"  read {i}/{len(files)}")
+
+    # 3. de-duplicate (exact, then perceptual)
+    by_sha: dict[str, Photo] = {}
+    exact = 0
+    for ph in photos:
+        keep = by_sha.get(ph.sha1)
+        if keep is None:
+            by_sha[ph.sha1] = ph
+        else:
+            exact += 1
+            keep.dupes.append(ph.path)
+
+    unique: list[Photo] = []
+    near = 0
+    for ph in sorted(by_sha.values(), key=lambda q: (-q.pixels, -q.size)):
+        match = next(
+            (u for u in unique if (u.phash - ph.phash) <= args.threshold and (u.dhash - ph.dhash) <= args.threshold + 4),
+            None,
+        )
+        if match is None:
+            unique.append(ph)
+        else:
+            near += 1
+            match.dupes.append(ph.path)  # unique is sorted best-first, so `match` is already the better copy
+
+    unique.sort(key=lambda q: (q.taken, str(q.path)))
+    if args.max and len(unique) > args.max:
+        step = len(unique) / args.max
+        unique = [unique[math.floor(i * step)] for i in range(args.max)]
+
+    print(f"  {unreadable} unreadable, {small} too small, {exact} exact duplicates, {near} near-duplicates removed")
+    print(f"  → {len(unique)} unique photos for the train")
+    if not unique:
+        sys.exit("Nothing to do.")
+    if args.dry_run:
+        for u in unique:
+            extra = f"  (+{len(u.dupes)} duplicate{'s' if len(u.dupes) > 1 else ''})" if u.dupes else ""
+            print(f"    {u.taken:%Y-%m-%d}  {u.path.relative_to(src)}{extra}")
+        return
+
+    # 4. crop + write
+    for d in (out_thumb, out_full):
+        if d.exists():
+            shutil.rmtree(d)
+        d.mkdir(parents=True)
+    finder = FaceFinder(project / ".cache")
+
+    manifest = []
+    tiles = []
+    with_face = 0
+    for n, ph in enumerate(unique, 1):
+        img = load(ph.path)
+        rgb = np.asarray(img)
+        faces, precise = finder.find(rgb)
+        ph.faces = len(faces)
+        with_face += bool(faces)
+        x, y, side = face_crop(rgb, faces, precise)
+
+        name = f"{n:03d}.webp"
+        thumb = img.crop((x, y, x + side, y + side)).resize((THUMB, THUMB), Image.LANCZOS)
+        thumb.save(out_thumb / name, "WEBP", quality=80, method=6)
+        full = img.copy()
+        full.thumbnail((FULL, FULL), Image.LANCZOS)
+        full.save(out_full / name, "WEBP", quality=80, method=6)
+
+        r, g, b = (int(v) for v in np.asarray(thumb.resize((1, 1))).reshape(3))
+        manifest.append({
+            "n": n,
+            "thumb": f"/photos/train/thumb/{name}",
+            "full": f"/photos/train/full/{name}",
+            "w": full.width,
+            "h": full.height,
+            "color": f"#{r:02x}{g:02x}{b:02x}",
+            "taken": ph.taken.strftime("%Y-%m-%d"),
+            "faces": ph.faces,
+            "source": str(ph.path.relative_to(src)),
+        })
+        if args.preview:
+            tiles.append(thumb.resize((180, 180)))
+        print(f"  [{n:03d}/{len(unique)}] {'face ' if faces else 'scene'}  {ph.path.relative_to(src)}")
+
+    manifest_path.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+    if args.preview and tiles:
+        cols = 10
+        sheet = Image.new("RGB", (cols * 184, math.ceil(len(tiles) / cols) * 184), (250, 249, 245))
+        for i, t in enumerate(tiles):
+            sheet.paste(t, ((i % cols) * 184 + 2, (i // cols) * 184 + 2))
+        sheet.save(project / "train-preview.jpg", quality=85)
+        print("  preview → train-preview.jpg")
+
+    print(f"\nDone: {len(unique)} photos on the train ({with_face} centred on a face, "
+          f"{len(unique) - with_face} on the most detailed area).")
+    print("Run `npm run dev` and scroll to the photo train.")
+
+
+if __name__ == "__main__":
+    main()
+</file>
+
+<file path=".gitignore">
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# original full-size photos (the optimised copies in public/photos are what gets deployed)
+/photos
+
+# photo-train script cache + preview
+/.cache
+/train-preview.jpg
+</file>
+
+<file path="eslint.config.mjs">
+import { defineConfig, globalIgnores } from "eslint/config";
+import nextVitals from "eslint-config-next/core-web-vitals";
+import nextTs from "eslint-config-next/typescript";
+
+const eslintConfig = defineConfig([
+  ...nextVitals,
+  ...nextTs,
+  // Override default ignores of eslint-config-next.
+  globalIgnores([
+    // Default ignores of eslint-config-next:
+    ".next/**",
+    "out/**",
+    "build/**",
+    "next-env.d.ts",
+  ]),
+]);
+
+export default eslintConfig;
+</file>
+
+<file path="next.config.ts">
+import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {
+  reactStrictMode: false,
+};
+
+export default nextConfig;
+</file>
+
+<file path="package.json">
+{
+  "name": "kira-a-universe-made-for-you",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "photos": "node scripts/photos.mjs",
+    "predev": "node scripts/photos.mjs",
+    "dev": "next dev",
+    "prebuild": "node scripts/photos.mjs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@fontsource-variable/hanken-grotesk": "^5.3.0",
+    "@fontsource-variable/source-serif-4": "^5.3.1",
+    "@fontsource/caveat": "^5.3.0",
+    "clsx": "^2.1.1",
+    "gsap": "^3.15.0",
+    "lenis": "^1.3.11",
+    "motion": "^12.43.0",
+    "next": "16.2.12",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "tailwind-merge": "^3.6.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.12",
+    "sharp": "^0.34.5",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
+</file>
+
+<file path="postcss.config.mjs">
+const config = {
+  plugins: {
+    "@tailwindcss/postcss": {},
+  },
+};
+
+export default config;
+</file>
+
+<file path="README.md">
+# Kira — a universe made for you
+
+A scroll-driven birthday film in eight chapters, built for Kira's 22nd birthday (3 December 2026).
+
+Stack: Next.js 16 · React 19 · GSAP + ScrollTrigger · Lenis · Motion · self-hosted fonts (Source Serif 4, Hanken Grotesk, Caveat for the letter signature only).
+
+Look: quiet and warm, in the spirit of Anthropic's visual style — ivory and pampas paper grounds, slate ink, a single clay accent, serif headings. All colours are tokens at the top of `app/globals.css`; the per-chapter backgrounds are in `components/system/ThemeDirector.tsx`.
+
+## Run it
+
+```bash
+npm install
+npm run dev          # http://localhost:3000/?preview  (prepares photos first)
+```
+
+The site is **locked behind a countdown until 00:00 IST on 3 December**. To see it before then, add `?preview` to the URL (works locally and on the live site — just don't send her that link).
+
+Production check:
+
+```bash
+npm run build && npm start
+```
+
+## Deploy (Vercel, free)
+
+1. Push this folder to a private GitHub repo.
+2. vercel.com → Add New → Project → import the repo → Deploy (no settings needed).
+3. Open `https://your-site.vercel.app/?preview` on your own phone and scroll the whole thing once.
+4. Send her the plain link (without `?preview`) whenever you like — it opens itself at midnight.
+
+## Personalise it — one file
+
+Everything personal lives in **`content/kira.ts`**. Search for `TODO(Poojan)`:
+
+| What | Where |
+|---|---|
+| Her photos | See **Photos** below |
+| Your song | `public/audio/birthday-song.mp3` |
+| Photo-line captions | `trailPhotos` |
+| Exhibition wall labels | `exhibits` |
+| Memories / dates / optional memory photos | `memories` |
+| Ledger jokes, audit report | `ledger` |
+| The little things | `littleThings` |
+| The letter (please rewrite in your own voice) | `letter` |
+| Credits, last line, secret wish | `credits`, `finalLine`, `secretWish` |
+| Unlock moment | `unlockAt` |
+
+## Photos (built for 60, works with any number)
+
+1. Delete the 13 placeholder images in the **`photos/`** folder (project root, not `public/`).
+2. Copy in all of Kira's photos — JPG, PNG, WebP or AVIF, any size, any names. **iPhone HEIC files must be exported as JPG first.**
+3. They're used in filename order, so rename them `01.jpg`, `02.jpg` … (or `01_beach.jpg` …) to choose the order.
+4. Run `npm run photos` (it also runs automatically on `npm run dev` / `npm run build`).
+
+This creates small thumbnails (`public/photos/thumb/`) and full-size versions (`public/photos/md/` for the wall, `public/photos/full/`), fixes phone rotation, and records each photo's shape and colour so nothing jumps while loading. Unchanged photos are skipped on re-runs.
+
+Where they appear:
+- **22 of them** ride the photo train (`trainCarriages`).
+- **All of them** in the photo wall (2 columns on phones, 3 on tablets, 4 on desktop), each opens full screen on tap; "View all as a grid" shows every photo at once.
+- **5 of them** in "The world through my eyes" — choose them by number in `exhibits` (`photo: 14`).
+- Memories can show one too (`photo: 21` in `memories`).
+- Captions (shown in the full-screen view): set specific ones in `captions` in `content/kira.ts` (`{ 1: "first selfie" }`); the rest get a sweet default.
+
+The original big files in `photos/` are git-ignored; only the optimised copies get deployed.
+
+## The chapters
+
+0. **Front door** — "For Kira" with a countdown while locked; then a thin line fills as photos load and an **Open** button appears (this tap also starts the song).
+1. **Opening** — the quote darkens word by word as she scrolls, then "Happy birthday, Kira." Tap her name: it changes into each of her nicknames.
+2. **The photo train** — the template's original photo line, back as its own section: one track (the same curve) with 22 photo carriages, one per year, picked evenly from all your photos. Drag it, hover to slow it, tap a carriage to open the photo. Change the count with `trainCarriages` in `content/kira.ts`.
+3. **{N} frames of you** — every photo in calm columns that drift slightly as she scrolls. Tap to open full screen (swipe / arrows / Esc).
+4. **The world through my eyes** — five favourites, large, each with a short gallery-style label.
+5. **How we got here** — your story as a simple timeline; a thin line fills as she reads.
+6. **The economics of loving you** — a tidy annual report: balance sheet, happiness P&L, a depreciation chart she can drag, and the auditor's opinion.
+7. **Little things** — cards she taps open one at a time.
+8. **A letter** — large type on a dark page; each paragraph comes up as she reaches it.
+9. **The end** — credits, the last line, 22 candles to blow out, a secret wish, and "Start again".
+
+Hidden: small ✦ notes in the photo and economics sections, and the nickname tap.
+
+## Engineering notes
+
+- `components/train/MarqueeAlongSvgPath.tsx` is the template's original `LineCmp` refactored: hooks were called inside `.map()`, scroll speed watched a non-scrolling div, and there was no tap support.
+
+- Every GSAP effect lives in `gsap.context()` / `matchMedia()` and is reverted on unmount; observers and listeners are cleaned up.
+- Lenis smooths desktop wheels only; phones keep native momentum scrolling. `svh` units + `ignoreMobileResize` avoid URL-bar jumps.
+- `prefers-reduced-motion`: no pins or scrubs, everything readable as a normal page.
+- Removed: Spline, Three.js/R3F, page-flip, howler, balloons, confetti, parallax-tilt, framer-motion (duplicate of motion), the old iframe pages and the template's song/assets.
+</file>
+
+<file path="tsconfig.json">
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": ["./*"]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    "**/*.mts"
+  ],
+  "exclude": ["node_modules", "spline-3d-integration"]
+}
+</file>
+
+</files>
